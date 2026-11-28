@@ -1,0 +1,203 @@
+{
+ "theme": "경제 뉴스 쉽게 풀기",
+ "topic": {
+  "topic": "생활물가지수와 소비자물가지수의 차이",
+  "keyword": "생활물가지수 소비자물가지수 차이",
+  "angle": "10월 두 숫자가 왜 다른지",
+  "why": "물가 발표 때마다 체감과 숫자가 다르다는 반응이 많음"
+ },
+ "title": "소비자물가 2.8%, 생활물가는 2.6%인 이유",
+ "mood": "calm",
+ "caption": "뉴스의 물가 숫자와 장바구니 물가가 다르게 느껴졌다면, 두 지수가 무엇을 재는지 알아두세요.",
+ "hashtags": [
+  "생활물가지수",
+  "소비자물가",
+  "체감물가",
+  "물가",
+  "경제"
+ ],
+ "visual_style": "cinematic documentary photograph, deep teal and amber lighting",
+ "scenes": [
+  {
+   "narration": "여러분 이거 생각보다 사람들 잘 몰라요. 뉴스에 나오는 물가 숫자와 장바구니 물가는 다를 수 있어요.",
+   "headline": "물가 숫자의 비밀",
+   "keywords": "grocery receipt",
+   "image_prompt": "Extreme close-up of a long paper shopping receipt spilling from a grocery bag, large foreground, tiny supermarket shelves blurred far behind, flying paper scraps, dramatic scale contrast",
+   "motion": "pull_out",
+   "chart": null
+  },
+  {
+   "narration": "10월 소비자물가는 1년 전보다 2.8퍼센트 올랐어요.",
+   "headline": "10월 물가 2.8%",
+   "keywords": "price tag",
+   "image_prompt": "Low angle looking up at a tall stack of grocery items on a shelf, diagonal composition, warm light streaks, motion blur",
+   "motion": "tilt_up",
+   "chart": {
+    "type": "stat",
+    "badge": "2026년 10월 발표",
+    "left_label": "소비자물가",
+    "left": "전년 대비 2.8%",
+    "right_label": "내 장바구니",
+    "right": "같을까요?"
+   }
+  },
+  {
+   "narration": "이 숫자는 458개 품목을 모두 담은 전체 평균이에요.",
+   "headline": "458개 전체 평균",
+   "keywords": "supermarket aisle",
+   "image_prompt": "High angle looking down at a wide supermarket aisle with many different products, diagonal composition, soft teal lighting",
+   "motion": "pan_left",
+   "chart": null
+  },
+  {
+   "narration": "생활물가지수는 그중 144개, 자주 사고 가격에 민감한 품목만 따로 모았어요.",
+   "headline": "자주 사는 144개",
+   "keywords": "shopping basket",
+   "image_prompt": "A shopping basket full of everyday groceries in the foreground, large foreground object, small distant market background, amber light",
+   "motion": "push_in",
+   "chart": {
+    "type": "flow",
+    "badge": "두 지수의 관계",
+    "nodes": [
+     {
+      "title": "소비자물가",
+      "desc": "458개 품목"
+     },
+     {
+      "title": "그중 골라서",
+      "desc": "자주 사는 것"
+     },
+     {
+      "title": "생활물가",
+      "desc": "144개 품목"
+     }
+    ],
+    "cta": ""
+   }
+  },
+  {
+   "narration": "같은 달 생활물가지수는 2.6퍼센트 올라서, 숫자가 서로 달랐어요.",
+   "headline": "두 숫자는 달라요",
+   "keywords": "calculator",
+   "image_prompt": "Calculator and two small stacks of coins side by side on a wooden table, low angle, falling coins, motion blur, teal and amber lighting",
+   "motion": "pan_right",
+   "chart": {
+    "type": "compare",
+    "badge": "10월 전년 동월 대비",
+    "bars": [
+     {
+      "name": "소비자물가",
+      "value": 2.8,
+      "display": "2.8%"
+     },
+     {
+      "name": "생활물가",
+      "value": 2.6,
+      "display": "2.6%"
+     }
+    ]
+   }
+  },
+  {
+   "narration": "체감물가는 집집마다 달라요. 내가 자주 사는 품목의 가격표도 함께 보세요.",
+   "headline": "내 가격표도 확인",
+   "keywords": "kitchen table",
+   "image_prompt": "A person's hands holding a pen over a notebook at a kitchen table with groceries, high angle looking down, calm warm light",
+   "motion": "tilt_down",
+   "chart": null
+  },
+  {
+   "narration": "저장해 두고, 다음 물가 발표 때 두 숫자를 비교해 보세요.",
+   "headline": "두 숫자 비교하기",
+   "keywords": "city morning",
+   "image_prompt": "Stable centered composition of a quiet city street at morning with soft golden light, wide shot",
+   "motion": "push_in",
+   "chart": null
+  }
+ ],
+ "facts": "국가데이터처(구 통계청) 2026년 10월 소비자물가동향(2026년 11월 3일 발표, 정책브리핑 korea.kr 게재): 소비자물가지수 120.73(2020=100), 전년동월 대비 2.8% 상승(전월 2.9%), 전월 대비 0.2% 상승. 생활물가지수는 전월 대비 0.1%, 전년동월 대비 2.6% 상승. 신선식품지수는 전년동월 대비 6.2% 하락. 식품이외 품목은 전년동월 대비 3.2% 상승, 석유류 가격 상승 폭이 컸다고 설명.\ne-나라지표(index.go.kr) 생활물가지수 설명: 소비자들이 체감하는 물가를 설명하기 위해 작성, 구입 빈도가 높고 지출 비중이 커서 가격 변동을 민감하게 느끼는 144개 품목 대상, 전체 소비자물가지수는 458개 품목(2020년 기준). 체감물가는 가구마다 차이가 있을 수 있다고 안내. 기준연도 개편(2025년 기준) 시 품목 구성이 바뀔 수 있어 확정 수치는 공식 발표를 확인.",
+ "sources": [
+  "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156787698",
+  "https://www.index.go.kr/unify/idx-info.do?idxCd=1060"
+ ],
+ "blog": {
+  "titles": [
+   "생활물가지수 소비자물가지수 차이, 10월 2.6% 2.8% 읽는 법",
+   "소비자물가 2.8%인데 왜 체감은 다를까? 생활물가지수 144개 품목",
+   "생활물가지수란? 소비자물가지수와 다른 점 3분 정리"
+  ],
+  "main_keyword": "생활물가지수 소비자물가지수 차이",
+  "sub_keywords": [
+   "생활물가지수 144개 품목",
+   "10월 소비자물가 2.8%",
+   "체감물가"
+  ],
+  "meta_description": "뉴스의 소비자물가 2.8%와 생활물가지수 2.6%는 왜 다를까요? 458개 품목과 144개 품목의 차이, 10월 수치 읽는 법과 내 체감물가 확인법을 정리했습니다.",
+  "intro": "뉴스에서 '10월 소비자물가 2.8% 상승'이라는 말을 들어도 장바구니 사정은 다르게 느껴질 때가 있습니다. 이럴 때 함께 보는 숫자가 생활물가지수입니다. 이 글에서는 생활물가지수와 소비자물가지수의 차이, 2026년 10월 발표 수치를 어떻게 읽어야 하는지 차근차근 정리합니다.",
+  "sections": [
+   {
+    "heading": "소비자물가지수는 무엇을 재나요",
+    "body": "소비자물가지수는 가구가 소비하는 상품과 서비스의 가격 변화를 종합해 보여 주는 대표 물가 지표입니다. 현재 기준(2020년 기준)으로 458개 품목이 담겨 있어, 먹거리뿐 아니라 집세, 교육, 교통, 통신처럼 폭넓은 항목의 평균 흐름을 나타냅니다. 2026년 10월 소비자물가지수는 120.73(2020년=100)으로 1년 전보다 2.8% 올랐고, 전월의 2.9%보다는 0.1%포인트 낮아졌습니다. 전월과 비교하면 0.2% 올랐습니다. 이 숫자는 국가데이터처가 2026년 11월 3일 발표했습니다. 전체 평균이라는 점이 핵심입니다. 자주 사지 않는 품목도, 한 번 사면 오래 쓰는 품목도 같은 틀 안에서 비중에 따라 반영됩니다.",
+    "image": "scene_02.jpg",
+    "experience_hint": "내가 최근 한 달 동안 가장 자주 산 품목을 적어 두고 가격이 어땠는지 직접 덧붙여 보세요."
+   },
+   {
+    "heading": "생활물가지수는 어떻게 다른가요",
+    "body": "생활물가지수는 소비자들이 체감하는 물가를 설명하기 위해 만든 지수입니다. 전체 458개 품목 가운데 구입 빈도가 높고 지출 비중이 커서 가격 변동을 민감하게 느끼는 144개 품목을 골라 따로 계산합니다. 쉽게 말해 소비자물가지수가 '전체 평균'이라면 생활물가지수는 '자주 사는 것들의 평균'입니다. 그래서 두 숫자는 같은 시기에도 서로 다를 수 있습니다. 두 지수는 별개의 통계가 아니라 같은 조사 안에서 나오고, 생활물가는 전체의 부분 집합이라고 이해하면 쉽습니다.",
+    "image": "scene_04.jpg",
+    "experience_hint": "장 볼 때 가장 자주 사는 품목 세 가지를 직접 정해 보면 비교가 쉬워집니다."
+   },
+   {
+    "heading": "2026년 10월 수치로 보면",
+    "body": "같은 10월 자료에서 생활물가지수는 전년 같은 달보다 2.6%, 전월보다 0.1% 올랐습니다. 소비자물가 2.8%와 비교하면 0.2%포인트 낮은 숫자입니다. 같은 발표에서 신선식품지수는 전년 같은 달보다 6.2% 내렸고, 식품 이외 품목은 3.2% 올랐으며 석유류 가격 상승 폭이 컸다고 설명했습니다. 즉 어떤 품목을 많이 사느냐에 따라 체감은 달라질 수 있습니다. 다만 이 숫자 하나로 '체감물가가 낮다' 또는 '높다'고 단정하기는 어렵습니다. 어디까지나 2026년 10월 한 달의 공식 수치입니다.",
+    "image": "scene_05.jpg",
+    "experience_hint": "내 영수증이나 카드 내역에서 10월과 작년 같은 달을 비교해 보셨다면 그 경험을 적어 보세요."
+   },
+   {
+    "heading": "왜 내 체감과 다를 수 있을까",
+    "body": "지수는 전국 가구의 평균 소비 구조를 기준으로 만든 숫자입니다. 그래서 자가 거주 가구와 월세 가구, 자동차를 자주 타는 사람과 대중교통을 타는 사람의 체감은 같을 수 없습니다. 공식 안내에서도 체감물가는 가구마다 차이가 있을 수 있다고 설명합니다. 또 가격이 오른 품목은 눈에 잘 띄고 내린 품목은 잘 기억하지 못하는 경향이 있어, 숫자와 느낌의 차이가 더 커지기도 합니다. 지수를 '정답'이 아니라 '기준선'으로 쓰는 것이 좋습니다. 예를 들어 외식과 배달을 자주 하는 가구는 가공식품과 외식 가격 변화에, 자가용 이용이 많은 가구는 석유류 가격 변화에 더 크게 영향을 받습니다. 반대로 신선식품 가격이 내려도 장을 거의 보지 않는 가구는 그 혜택을 느끼기 어렵습니다. 그래서 같은 2.8%라는 숫자를 보고도 사람마다 '그 정도는 아닌데' 또는 '훨씬 더 오른 것 같은데'라고 다르게 반응하게 됩니다.",
+    "image": "scene_06.jpg",
+    "experience_hint": "본인 가구의 소비 구조(주거, 교통, 식비 비중)를 한두 문장으로 소개해 보세요."
+   },
+   {
+    "heading": "앞으로 물가 뉴스를 볼 때 확인할 것",
+    "body": "첫째, 헤드라인이 소비자물가 총지수인지 생활물가지수인지 확인하세요. 둘째, '전년 같은 달 대비'인지 '전월 대비'인지 기준을 보세요. 같은 달인데도 숫자가 크게 다르면 기준이 다른 경우가 많습니다. 셋째, 신선식품, 석유류처럼 변동이 큰 항목이 숫자를 끌어올렸는지 내렸는지 살펴보세요. 참고로 가격 변화를 더 정확히 반영하기 위해 기준연도를 2025년으로 바꾸는 개편이 진행 중이라 품목 구성이 달라질 수 있으니, 최신 정보는 국가데이터처 공식 발표를 확인하시길 권합니다.",
+    "image": "scene_07.jpg",
+    "experience_hint": "다음 발표 때 두 숫자를 직접 적어 두고 비교한 기록이 있다면 알려 주세요."
+   }
+  ],
+  "faq": [
+   {
+    "question": "생활물가지수와 소비자물가지수 중 어느 것이 더 정확한가요?",
+    "answer": "서로 쓰임이 다릅니다. 소비자물가지수는 전체 평균이고, 생활물가지수는 자주 사는 품목 144개만 모은 체감용 지표입니다."
+   },
+   {
+    "question": "생활물가지수는 몇 개 품목으로 만들어지나요?",
+    "answer": "e-나라지표 설명 기준으로 144개 품목이며, 전체 소비자물가지수는 458개 품목입니다. 기준연도 개편 때 달라질 수 있습니다."
+   },
+   {
+    "question": "10월 생활물가지수는 얼마나 올랐나요?",
+    "answer": "국가데이터처 발표 기준 전년 같은 달보다 2.6%, 전월보다 0.1% 올랐습니다."
+   }
+  ],
+  "conclusion": "소비자물가 2.8%와 생활물가 2.6%는 같은 달의 서로 다른 시선입니다. 헤드라인 숫자와 내 장바구니가 다르게 느껴진다면 어떤 지수인지, 어떤 기준인지를 먼저 확인해 보세요. 이 글은 투자나 소비를 권유하는 내용이 아니며, 정확한 최신 수치는 국가데이터처 공식 발표를 확인하세요.",
+  "sources": [
+   "정책브리핑 10월 소비자물가동향 https://www.korea.kr/briefing/policyBriefingView.do?newsId=156787698",
+   "e-나라지표 생활물가지수 https://www.index.go.kr/unify/idx-info.do?idxCd=1060"
+  ],
+  "tags": [
+   "생활물가지수",
+   "소비자물가지수",
+   "소비자물가",
+   "체감물가",
+   "10월소비자물가",
+   "물가상승률",
+   "국가데이터처",
+   "물가",
+   "경제뉴스",
+   "장바구니물가",
+   "물가지수",
+   "경제주막"
+  ]
+ }
+}
