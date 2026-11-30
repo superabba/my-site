@@ -1,0 +1,3 @@
+- 종합부동산세법 제20조 (국가법령정보센터 law.go.kr)
+- 택스타임즈 12월 세무일지 (taxtimes.co.kr, 2026-11)
+- 토스뱅크 종합부동산세 안내 (tossbank.com/articles/real-estate-tax)
