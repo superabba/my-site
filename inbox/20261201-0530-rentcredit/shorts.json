@@ -1,0 +1,214 @@
+{
+ "theme": "세금·연말정산",
+ "topic": {
+  "topic": "월세 세액공제 조건과 서류",
+  "keyword": "월세 세액공제",
+  "angle": "최대 170만원 받기 위한 조건·서류 체크",
+  "why": "연말정산 시즌 직전 확인 수요"
+ },
+ "title": "월세 세액공제 최대 170만원, 조건 체크",
+ "mood": "calm",
+ "caption": "월세 세액공제 대상과 공제율, 한도, 서류를 정리했어요. 연말정산 전에 확인하세요.",
+ "hashtags": [
+  "월세세액공제",
+  "연말정산",
+  "절세",
+  "무주택",
+  "경제주막"
+ ],
+ "visual_style": "cinematic documentary photograph, warm amber and soft teal lighting",
+ "scenes": [
+  {
+   "narration": "여러분 월세 세액공제 받으려면 뭐 필요한지 아세요? 최대 170만원을 돌려받을 수 있어요.",
+   "headline": "최대 170만원",
+   "keywords": "rent tax,money",
+   "image_prompt": "Extreme close-up of rent money and a house key on a table, coins falling, motion blur, dramatic scale contrast",
+   "motion": "pull_out",
+   "chart": {
+    "type": "stat",
+    "badge": "월세 세액공제",
+    "left_label": "연 월세",
+    "left": "1,000만원까지",
+    "right_label": "최대 환급",
+    "right": "170만원"
+   }
+  },
+  {
+   "narration": "총급여 8천만원 이하 무주택 세대의 근로자가 대상이에요.",
+   "headline": "총급여 8천만원 이하",
+   "keywords": "apartment,tenant",
+   "image_prompt": "Low angle view looking up at a small apartment building at dusk, large foreground door key, small distant windows glowing",
+   "motion": "push_in",
+   "chart": null
+  },
+  {
+   "narration": "공제율은 총급여 5,500만원 이하면 17퍼센트, 넘으면 15퍼센트예요.",
+   "headline": "17퍼센트 vs 15퍼센트",
+   "keywords": "percent,tax",
+   "image_prompt": "High angle view of two stacks of coins of different heights on a desk, diagonal composition, soft light",
+   "motion": "pan_right",
+   "chart": {
+    "type": "compare",
+    "badge": "세액공제율",
+    "bars": [
+     {
+      "name": "5,500만원 이하",
+      "value": 17,
+      "display": "17%"
+     },
+     {
+      "name": "8,000만원 이하",
+      "value": 15,
+      "display": "15%"
+     }
+    ]
+   }
+  },
+  {
+   "narration": "공제 대상 월세는 연 1,000만원까지만 인정돼요.",
+   "headline": "연 1,000만원 한도",
+   "keywords": "limit,rent",
+   "image_prompt": "Large foreground wall calendar page with money envelope, small distant window, falling coins, warm light",
+   "motion": "tilt_up",
+   "chart": null
+  },
+  {
+   "narration": "집은 85제곱미터 이하이거나 기준시가 4억원 이하여야 해요.",
+   "headline": "집 크기와 기준시가",
+   "keywords": "small apartment,room",
+   "image_prompt": "Diagonal composition of a compact studio apartment interior, large foreground chair, small distant window",
+   "motion": "pan_left",
+   "chart": null
+  },
+  {
+   "narration": "계약서 주소와 주민등록 주소가 같아야 해요.",
+   "headline": "주소가 같아야 해요",
+   "keywords": "contract,address",
+   "image_prompt": "Close-up of a rental contract paper and a pen, flying papers, motion blur, shallow depth of field",
+   "motion": "push_in",
+   "chart": {
+    "type": "flow",
+    "badge": "준비 서류",
+    "nodes": [
+     {
+      "title": "계약서",
+      "desc": "임대차계약서 사본"
+     },
+     {
+      "title": "등본",
+      "desc": "주민등록표등본"
+     },
+     {
+      "title": "이체내역",
+      "desc": "월세 지급 증빙"
+     }
+    ],
+    "cta": "연말정산 전 준비"
+   }
+  },
+  {
+   "narration": "월세를 계좌이체한 내역도 꼭 챙겨 두세요.",
+   "headline": "이체 내역 보관",
+   "keywords": "bank transfer,receipt",
+   "image_prompt": "High angle view of a smartphone showing a blank banking screen next to receipts on a desk, light streaks",
+   "motion": "tilt_down",
+   "chart": null
+  },
+  {
+   "narration": "저장해 두고 연말정산 전에 확인해 보세요.",
+   "headline": "저장해 두세요",
+   "keywords": "calendar,winter",
+   "image_prompt": "Stable composition of a desk with a calendar showing December, warm lamp light, tidy documents",
+   "motion": "pull_out",
+   "chart": null
+  }
+ ],
+ "facts": "월세 세액공제 요건(정부정책포털 https://portal.barogov.kr/policy/rent-tax-credit/ 기준): 총급여 8,000만원 이하 근로자(또는 종합소득금액 7,000만원 이하), 무주택 세대의 세대주 또는 세대원(세대원이 받으려면 세대주가 주택 관련 공제를 받지 않아야 함). 공제율은 총급여 5,500만원 이하 17퍼센트, 5,500만원 초과 8,000만원 이하 15퍼센트. 공제 대상 월세액은 연 1,000만원까지이므로 최대 환급은 17퍼센트 구간 170만원, 15퍼센트 구간 150만원. 주택은 국민주택규모(85제곱미터) 이하 또는 기준시가 4억원 이하이며 주거용 오피스텔·고시원 포함. 임대차계약서상 주소와 주민등록표상 주소가 같아야 하고 계약은 본인 또는 기본공제대상자 명의여야 함. 서류는 주민등록표등본, 임대차계약증서 사본, 월세 지급 증빙(계좌이체 영수증 등)이며 연말정산 시 회사에, 종합소득세 신고 시 홈택스에 제출. 한도 1,000만원·소득 상한 8,000만원 확대는 2023년 귀속분부터라는 설명이 다수 매체에 있으나 세부 시행 시점과 최신 개정은 국세청 안내에서 확인 필요. 소득 기준 표기가 자료마다 달라 최종 기준은 국세청·홈택스 공식 안내를 따라야 함.",
+ "sources": [
+  "https://portal.barogov.kr/policy/rent-tax-credit/",
+  "https://www.nts.go.kr"
+ ],
+ "blog": {
+  "titles": [
+   "월세 세액공제 최대 170만원, 받기 전 확인할 5가지",
+   "월세 세액공제 조건과 서류 총정리",
+   "연말정산 월세 공제, 17퍼센트와 15퍼센트 차이"
+  ],
+  "main_keyword": "월세 세액공제",
+  "sub_keywords": [
+   "연말정산 월세",
+   "월세 공제 서류",
+   "무주택 세대주"
+  ],
+  "meta_description": "월세 세액공제 대상, 공제율 17퍼센트와 15퍼센트, 연 1,000만원 한도, 필요한 서류를 정부정책포털 기준으로 정리했어요.",
+  "intro": "월세로 사는 직장인이라면 연말정산에서 월세 세액공제를 확인해 보셨나요? 월세 세액공제는 조건만 맞으면 최대 170만원까지 세금을 줄일 수 있는 항목이에요. 이 글에서는 대상, 공제율, 한도, 서류를 순서대로 정리해 드릴게요.",
+  "sections": [
+   {
+    "heading": "월세 세액공제, 누가 받을 수 있나",
+    "body": "월세 세액공제는 세금에서 직접 빼 주는 공제라서 해당된다면 놓치기 아까운 항목이에요. 정부정책포털 안내 기준으로 총급여 8,000만원 이하 근로자가 대상이며, 종합소득세를 신고하는 경우에는 종합소득금액 7,000만원 이하로 안내돼 있어요. 또 무주택 세대의 세대주이거나 세대원이어야 합니다. 세대원이 공제를 받으려면 세대주가 주택 관련 공제를 받지 않아야 하니, 가족 안에서 누가 받을지 미리 정해 두는 것이 좋아요.",
+    "image": "scene_01.jpg",
+    "experience_hint": "본인의 월세와 총급여 구간을 직접 대입해 본 경험이 있다면 한 문장 덧붙이세요."
+   },
+   {
+    "heading": "공제율과 한도, 얼마나 돌려받나",
+    "body": "공제율은 총급여 5,500만원 이하면 17퍼센트, 5,500만원 초과 8,000만원 이하면 15퍼센트예요. 공제 대상이 되는 월세액은 연 1,000만원까지라서, 1,000만원을 모두 낸 경우 최대 환급액은 17퍼센트 구간 170만원, 15퍼센트 구간 150만원이 됩니다. 월세를 월 50만원씩 1년 내면 600만원이라 17퍼센트 구간이면 102만원 정도가 세액에서 빠지는 식이에요. 다만 실제 환급은 내야 할 세금이 있어야 하므로 결정세액을 넘길 수는 없습니다.",
+    "image": "scene_02.jpg",
+    "experience_hint": "본인의 월세와 총급여 구간을 직접 대입해 본 경험이 있다면 한 문장 덧붙이세요."
+   },
+   {
+    "heading": "집 조건: 면적과 기준시가",
+    "body": "공제를 받으려면 주택이 국민주택규모인 85제곱미터 이하이거나 기준시가 4억원 이하여야 해요. 주거용 오피스텔과 고시원도 포함됩니다. 기준시가는 공시가격을 말하니, 계약 전이나 연말정산 전에 내가 사는 집의 기준시가를 한 번 확인해 보세요. 두 조건 중 하나만 충족하면 된다고 안내돼 있지만, 최종 판단은 국세청 안내로 확인하는 것이 안전해요.",
+    "image": "scene_04.jpg",
+    "experience_hint": "본인의 월세와 총급여 구간을 직접 대입해 본 경험이 있다면 한 문장 덧붙이세요."
+   },
+   {
+    "heading": "주소와 명의, 가장 많이 놓치는 부분",
+    "body": "임대차계약서상 주소와 주민등록표상 주소가 같아야 해요. 이사했는데 전입신고를 미루면 공제가 막힐 수 있어요. 또 계약은 본인 또는 기본공제대상자 명의여야 합니다. 월세를 이체할 때도 집주인 계좌로 보낸 기록이 남아야 하니, 현금보다는 계좌이체를 쓰는 습관이 도움이 돼요.",
+    "image": "scene_05.jpg",
+    "experience_hint": "본인의 월세와 총급여 구간을 직접 대입해 본 경험이 있다면 한 문장 덧붙이세요."
+   },
+   {
+    "heading": "필요한 서류와 제출 방법",
+    "body": "준비할 서류는 주민등록표등본, 임대차계약서 사본, 월세 지급 증빙이에요. 월세 지급 증빙은 계좌이체 영수증이나 무통장입금증이 대표적이에요. 연말정산 때는 회사에 제출하고, 놓쳤다면 종합소득세 신고 때 홈택스로 신청하는 방법이 안내돼 있어요. 올해 연말정산 안내문과 회사 일정도 함께 확인하세요.",
+    "image": "scene_06.jpg",
+    "experience_hint": "본인의 월세와 총급여 구간을 직접 대입해 본 경험이 있다면 한 문장 덧붙이세요."
+   }
+  ],
+  "faq": [
+   {
+    "question": "월세 세액공제는 최대 얼마까지 받나요?",
+    "answer": "공제 대상 월세는 연 1,000만원까지이고, 총급여 5,500만원 이하는 17퍼센트라 최대 170만원, 5,500만원 초과 8,000만원 이하는 15퍼센트라 최대 150만원이에요."
+   },
+   {
+    "question": "월세를 못 챙겼다면 어떻게 하나요?",
+    "answer": "연말정산 때 놓쳤다면 종합소득세 신고 때 홈택스로 신청하는 방법이 안내돼 있어요. 구체적인 기간과 방법은 국세청 안내를 확인하세요."
+   },
+   {
+    "question": "세대원도 받을 수 있나요?",
+    "answer": "세대원이 공제받는 경우 세대주가 주택 관련 공제를 받지 않아야 해요. 가족 안에서 누가 받을지 먼저 정하세요."
+   }
+  ],
+  "conclusion": "월세 세액공제는 총급여 구간과 주소, 서류만 챙기면 어렵지 않아요. 기준은 개정될 수 있으니 국세청 안내와 회사 일정을 마지막으로 확인하세요.",
+  "sources": [
+   "정부정책포털 https://portal.barogov.kr/policy/rent-tax-credit/",
+   "국세청 https://www.nts.go.kr"
+  ],
+  "tags": [
+   "월세세액공제",
+   "연말정산",
+   "월세공제",
+   "무주택",
+   "세액공제",
+   "연말정산서류",
+   "홈택스",
+   "절세",
+   "직장인",
+   "세대주",
+   "임대차계약서",
+   "주민등록등본",
+   "17퍼센트",
+   "15퍼센트",
+   "경제주막"
+  ]
+ }
+}
