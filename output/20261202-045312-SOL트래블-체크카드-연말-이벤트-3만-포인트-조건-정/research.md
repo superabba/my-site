@@ -1,0 +1,3 @@
+- 서울파이낸스 은행브리핑 (2026-12-01, https://www.seoulfn.com/news/articleView.html?idxno=644544)
+- 인사이트코리아 신한은행 보도자료 기사 (2026-12-01, https://www.insightkorea.co.kr/news/articleView.html?idxno=260170)
+- 신한카드 SOL트래블 상품 안내 (https://www.shinhancard.com/pconts/html/card/travel/travel_credit.html)
