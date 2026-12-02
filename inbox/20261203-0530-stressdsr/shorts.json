@@ -1,0 +1,220 @@
+{
+ "theme": "부동산·청약·전월세",
+ "topic": {
+  "topic": "스트레스 DSR 3단계, 한도는 줄어도 이자는 그대로",
+  "keyword": "스트레스 DSR",
+  "angle": "한도 계산 구조 오해 바로잡기",
+  "why": "주담대 한도 조회 시 줄어든 한도에 당황하는 사람이 많아서"
+ },
+ "title": "스트레스 DSR, 한도만 줄고 이자는 그대로?",
+ "mood": "calm",
+ "caption": "주담대 한도가 줄었다면 스트레스 DSR 때문일 수 있어요. 실제 이자는 그대로인 이유를 짚어 드려요.",
+ "hashtags": [
+  "스트레스DSR",
+  "주담대",
+  "대출한도",
+  "DSR",
+  "부동산"
+ ],
+ "visual_style": "cinematic documentary photograph, deep teal and amber lighting",
+ "scenes": [
+  {
+   "narration": "여러분 지금 멈추고 이거부터 점검하세요. 주택담보대출 한도, 왜 예전보다 줄었을까요?",
+   "headline": "한도가 줄어든 이유",
+   "keywords": "loan approval desk",
+   "image_prompt": "Extreme close-up of a bank loan document with a red pen circling a smaller number, papers flying from the desk, dramatic low angle, shallow depth of field",
+   "motion": "push_in",
+   "chart": {
+    "type": "stat",
+    "badge": "오늘의 핵심",
+    "left_label": "내가 내는 이자",
+    "left": "그대로",
+    "right_label": "대출 한도",
+    "right": "줄 수 있음"
+   }
+  },
+  {
+   "narration": "범인은 스트레스 DSR이에요. 금리가 오를 때를 미리 가정해서 한도를 계산하는 제도예요.",
+   "headline": "스트레스 DSR이란",
+   "keywords": "interest rate stress",
+   "image_prompt": "High angle view of a small house model on a balance scale tipping under stacked coins, diagonal composition, soft cool light",
+   "motion": "pull_out",
+   "chart": null
+  },
+  {
+   "narration": "3단계는 2025년 7월부터 시행됐고, 기준 가산금리는 1.5퍼센트로 발표됐어요.",
+   "headline": "3단계, 가산 1.5%",
+   "keywords": "calendar july",
+   "image_prompt": "Wall calendar page with one date circled in red, large foreground object and small distant window, warm morning light",
+   "motion": "pan_right",
+   "chart": {
+    "type": "calendar",
+    "badge": "시행 시점",
+    "date": "2025년 7월 1일",
+    "event": "3단계 스트레스 DSR",
+    "forecast": "기준 가산금리 1.5%"
+   }
+  },
+  {
+   "narration": "중요한 점은, 실제로 내는 대출금리는 그대로라는 거예요. 한도 계산에만 더해져요.",
+   "headline": "이자는 그대로",
+   "keywords": "calculator keys",
+   "image_prompt": "Low angle looking up at a glowing calculator display on a dark desk with falling coins and light streaks, mid-motion",
+   "motion": "tilt_up",
+   "chart": {
+    "type": "impact",
+    "badge": "영향 흐름",
+    "steps": [
+     {
+      "desc": "가산금리를 더해 계산"
+     },
+     {
+      "desc": "갚을 수 있는 한도 감소"
+     },
+     {
+      "desc": "실제 이자는 변동 없음"
+     }
+    ]
+   }
+  },
+  {
+   "narration": "지방 주담대에는 낮은 0.75퍼센트를 연말까지 적용한다고 발표됐어요. 이후 기준은 금융회사에서 꼭 확인하세요.",
+   "headline": "지방은 0.75%",
+   "keywords": "map regions",
+   "image_prompt": "Large foreground paper map of Korea regions with a pencil, small distant city skyline blurred in background, diagonal composition",
+   "motion": "pan_left",
+   "chart": {
+    "type": "compare",
+    "badge": "2025년 발표 기준",
+    "bars": [
+     {
+      "name": "서울·경기·인천",
+      "value": 1.5,
+      "display": "1.5%"
+     },
+     {
+      "name": "지방 주담대",
+      "value": 0.75,
+      "display": "0.75%"
+     }
+    ]
+   }
+  },
+  {
+   "narration": "대출 받기 전에 한도부터 조회해 보세요. 저장해 두고 팔로우하세요.",
+   "headline": "한도부터 조회",
+   "keywords": "phone banking app",
+   "image_prompt": "Steady centered composition of a smartphone on a clean desk showing a blank glowing screen, calm teal and amber lighting",
+   "motion": "push_in",
+   "chart": {
+    "type": "flow",
+    "badge": "요약",
+    "nodes": [
+     {
+      "title": "한도 조회",
+      "desc": "사전 확인"
+     },
+     {
+      "title": "금리 유형",
+      "desc": "고정·변동 비교"
+     },
+     {
+      "title": "내 지역 기준",
+      "desc": "금융회사 확인"
+     }
+    ],
+    "cta": "저장해 두세요"
+   }
+  }
+ ],
+ "facts": "금융위원회 보도자료(3단계 스트레스 DSR 시행방안 확정·발표)에 따르면 3단계 스트레스 DSR은 2025년 7월 1일부터 시행되며 스트레스 금리는 1.50퍼센트다. 서울·경기·인천을 제외한 지방 주담대에는 2단계 스트레스 금리 0.75퍼센트를 2025년 12월 말까지 적용한다고 발표했다. 적용 대상은 DSR이 적용되는 전 업권의 사실상 모든 가계대출이며, 신용대출은 잔액 1억원 초과분에 스트레스 금리를 부과한다. 정책브리핑(korea.kr)에 따르면 스트레스 금리는 대출 한도 계산 시 더해지는 값이며 실제 대출금리에는 영향이 없다. 혼합형·주기형 대출은 고정금리 유도를 위해 스트레스 금리 적용 비율을 조정했다. 2026년 이후 지방 주담대 적용 기간과 지역별 수치는 출처마다 달라 확정하지 않았으며 금융회사 확인을 안내한다.",
+ "sources": [
+  "https://www.fsc.go.kr/no010101/84617",
+  "https://www.korea.kr/news/policyNewsView.do?newsId=148943522"
+ ],
+ "blog": {
+  "titles": [
+   "스트레스 DSR 3단계, 대출 한도 줄어든 이유",
+   "스트레스 DSR이란? 이자는 그대로인데 한도가 줄어드는 이유",
+   "주담대 한도 조회 전 알아둘 스트레스 DSR 3가지"
+  ],
+  "main_keyword": "스트레스 DSR 한도",
+  "sub_keywords": [
+   "3단계 스트레스 DSR",
+   "주택담보대출 한도",
+   "가산금리",
+   "지방 주담대"
+  ],
+  "meta_description": "스트레스 DSR은 금리가 오를 때를 가정해 대출 한도를 계산하는 제도입니다. 실제 이자는 그대로인데 한도가 줄어드는 이유를 정리했어요.",
+  "intro": "주택담보대출 한도를 조회했는데 예전 기준보다 적게 나와 당황한 분들이 많습니다. 이런 일이 생기는 대표적인 이유가 스트레스 DSR입니다. 이 글에서는 스트레스 DSR이 무엇인지, 3단계에서 무엇이 달라졌는지, 대출을 받기 전에 무엇을 확인하면 좋은지 차근차근 정리합니다.",
+  "sections": [
+   {
+    "heading": "스트레스 DSR, 한마디로 무엇인가요",
+    "body": "DSR은 연간 소득에서 모든 대출의 원리금 상환액이 차지하는 비율을 말합니다. 스트레스 DSR은 여기에 한 가지를 더합니다. 앞으로 금리가 오를 수 있다고 가정하고, 대출 금리에 가산금리를 더한 값으로 상환 능력을 계산하는 방식입니다. 금리가 갑자기 올라도 갚을 수 있는지를 미리 따져 보는 셈입니다. 그래서 같은 소득이라도 가산금리가 클수록 계산상 갚을 수 있는 금액, 즉 대출 한도가 줄어듭니다.",
+    "image": "scene_02.jpg",
+    "experience_hint": "본인이 한도를 조회해 본 경험이 있다면 어떤 점이 놀라웠는지 한 줄 덧붙여 보세요."
+   },
+   {
+    "heading": "3단계는 언제부터, 얼마나 적용되나요",
+    "body": "금융위원회 보도자료에 따르면 3단계 스트레스 DSR은 2025년 7월 1일부터 시행됐고, 기준 스트레스 금리는 1.50퍼센트로 발표됐습니다. 적용 대상은 DSR이 적용되는 전 업권의 사실상 모든 가계대출입니다. 주택담보대출뿐 아니라 신용대출 등도 포함되며, 신용대출은 잔액이 1억 원을 넘는 경우에 스트레스 금리를 부과한다고 안내되어 있습니다. 시행 전에 매매계약을 맺었거나 입주자모집공고가 난 경우에는 이전 규정을 적용하는 경과 규정도 있었습니다.",
+    "image": "scene_03.jpg",
+    "experience_hint": "대출 계약 시기에 따라 적용 기준이 달랐던 경험이 있다면 적어 보세요."
+   },
+   {
+    "heading": "실제 내는 이자는 그대로입니다",
+    "body": "가장 많이 하는 오해가 이 부분입니다. 스트레스 금리는 한도를 계산할 때만 더해지는 값입니다. 정책브리핑에서도 실제 대출금리에는 영향이 없다고 설명합니다. 즉 대출을 받았을 때 매달 내는 이자가 올라가는 것이 아니라, 받을 수 있는 금액의 상한이 낮아지는 효과입니다. 한도가 줄었다고 해서 금리가 오른 것으로 이해하면 대출 상품을 비교할 때 혼란이 생길 수 있으니 구분해서 보세요.",
+    "image": "scene_04.jpg",
+    "experience_hint": "한도와 금리를 헷갈렸던 경험이 있다면 짧게 덧붙여 보세요."
+   },
+   {
+    "heading": "지방 주담대는 따로 완화 기준이 있었어요",
+    "body": "금융위원회는 서울·경기·인천을 제외한 지방 주담대에 대해 2단계 스트레스 금리인 0.75퍼센트를 2025년 12월 말까지 적용하겠다고 발표했습니다. 지방 주택시장 상황을 고려한 조치였습니다. 다만 그 이후의 적용 기간이나 지역별 수치는 시기에 따라 조정될 수 있고, 인터넷에는 서로 다른 수치가 올라와 있어 확정해서 말하기 어렵습니다. 내가 사는 지역에 지금 어떤 기준이 적용되는지는 대출을 받으려는 금융회사나 금융위원회 공지에서 확인하는 것이 가장 정확합니다.",
+    "image": "scene_05.jpg",
+    "experience_hint": "거주 지역에서 확인한 기준이 있다면 적어 보세요."
+   },
+   {
+    "heading": "대출 받기 전 확인할 세 가지",
+    "body": "첫째, 대출을 신청하기 전에 한도 조회부터 해 보세요. 조회만으로 신용점수에 영향을 주지 않는 서비스도 있지만 금융회사별로 다르니 안내 문구를 읽어 보세요. 둘째, 금리 유형을 비교하세요. 금융당국은 혼합형·주기형 대출의 스트레스 금리 적용 비율을 조정해 고정금리를 유도하는 방향을 밝혔기 때문에, 금리 유형에 따라 계산되는 한도가 달라질 수 있습니다. 셋째, 내 지역과 대출 시점에 맞는 기준을 금융회사에 직접 물어보세요. 특정 상품을 권하는 것이 아니라 계획을 세우기 위한 확인 절차입니다.",
+    "image": "scene_06.jpg",
+    "experience_hint": "한도를 늘리기 위해 시도해 본 방법이 있다면 경험 위주로 적어 보세요."
+   }
+  ],
+  "faq": [
+   {
+    "question": "스트레스 DSR이 적용되면 내 이자도 올라가나요?",
+    "answer": "아닙니다. 스트레스 금리는 한도 계산에만 쓰이며 실제 대출금리에는 영향이 없다고 정책브리핑에서 설명합니다."
+   },
+   {
+    "question": "3단계 스트레스 금리는 몇 퍼센트인가요?",
+    "answer": "금융위원회 보도자료 기준으로 1.50퍼센트이고, 지방 주담대에는 0.75퍼센트를 2025년 12월 말까지 적용한다고 발표했습니다."
+   },
+   {
+    "question": "지금 내 대출에는 어떤 기준이 적용되나요?",
+    "answer": "지역과 대출 시점에 따라 다를 수 있어 금융회사나 금융위원회 공지에서 최신 기준을 확인해야 합니다."
+   }
+  ],
+  "conclusion": "스트레스 DSR은 이자를 올리는 제도가 아니라 한도를 계산하는 방식입니다. 한도가 줄었다면 이 구조를 먼저 이해하고, 금리 유형과 내 지역 기준을 확인한 뒤 무리하지 않는 범위에서 계획을 세우세요. 이 글은 정보 안내이며 특정 대출 상품을 권유하지 않습니다.",
+  "sources": [
+   "금융위원회 3단계 스트레스 DSR 시행방안 확정·발표 보도자료 https://www.fsc.go.kr/no010101/84617",
+   "정책브리핑 3단계 스트레스 DSR 7월부터 시행 https://www.korea.kr/news/policyNewsView.do?newsId=148943522"
+  ],
+  "tags": [
+   "스트레스DSR",
+   "3단계스트레스DSR",
+   "주택담보대출",
+   "대출한도",
+   "DSR",
+   "가산금리",
+   "주담대",
+   "지방주담대",
+   "금융위원회",
+   "대출규제",
+   "대출한도조회",
+   "부동산",
+   "내집마련",
+   "고정금리",
+   "변동금리",
+   "경제주막"
+  ]
+ }
+}
