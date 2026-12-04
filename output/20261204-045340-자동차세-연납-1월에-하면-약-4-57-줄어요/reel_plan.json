@@ -1,0 +1,34 @@
+{
+  "style": "swiss-motion",
+  "label": "스위스 타이포",
+  "reason": "월별 할인율 숫자 비교 중심 주제",
+  "duration": 57.80729166666665,
+  "fps": 30,
+  "rate": "+0%",
+  "frames": [
+    3.86,
+    12.66,
+    21.51,
+    28.82,
+    34.77,
+    42.41,
+    50.8,
+    55.97
+  ],
+  "music": {
+    "mood": "warm",
+    "track": "warm/josh-woodward-once-tomorrow-instrumental-version.m4a",
+    "credit": "🎵 Once Tomorrow (Instrumental Version) - Josh Woodward (CC BY 3.0, 편집) http://freemusicarchive.org/music/Josh_Woodward/Breadcrumbs/JoshWoodward-Breadcrumbs-NoVox-09-OnceTomorrow"
+  },
+  "narration": [
+    "자동차세, 1월에 한 번에 내면 약 4.57퍼센트 줄어듭니다.",
+    "서울시 안내로는 1월 4.57퍼센트, 3월 3.75퍼센트, 6월 2.51퍼센트, 9월 1.25퍼센트입니다.",
+    "법정 신청 기간은 1월 16일부터 31일까지입니다. 마감일은 지자체마다 다를 수 있습니다.",
+    "서울 차량은 서울시 이택스, 그 밖의 지역은 위택스에서 신청하는 것으로 안내됩니다.",
+    "연세액이 100만 원이면 1월 연납으로 약 4만 5,700원이 줄어듭니다.",
+    "현재 공제 기준은 5퍼센트입니다. 2027년 공고는 아직 확인 전이니 신청 전에 확인하세요.",
+    "1월 16일 이후 신청, 등록지 확인, 마감일 확인. 저장해 두고 1월에 꺼내 보세요.",
+    "자동차가 있는 가족과 친구에게도 공유해 주세요."
+  ],
+  "cards": []
+}

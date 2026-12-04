@@ -1,0 +1,2 @@
+- 서울특별시 행정분야 누리집 자동차세 연납 안내 (news.seoul.go.kr/gov/archives/574407)
+- 위택스 자동차세 연납 안내 (www.watax.kr/tax-payment/car-tax-annual-prepayment)
