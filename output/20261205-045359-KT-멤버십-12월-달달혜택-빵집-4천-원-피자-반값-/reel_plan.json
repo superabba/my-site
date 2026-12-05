@@ -1,0 +1,34 @@
+{
+  "style": "halftone-dossier",
+  "label": "복고 인쇄 사건 파일",
+  "reason": "할인 금액과 비율을 비교해 짚는 숫자 중심 주제",
+  "duration": 42.2139375,
+  "fps": 30,
+  "rate": "+0%",
+  "frames": [
+    2.89,
+    7.43,
+    12.78,
+    19.78,
+    26.18,
+    31.47,
+    36.33,
+    40.4
+  ],
+  "music": {
+    "mood": "bright",
+    "track": "bright/revolution-void-scattered-knowledge.m4a",
+    "credit": "🎵 Scattered Knowledge - Revolution Void (CC BY 3.0, 편집) http://freemusicarchive.org/music/Revolution_Void/The_Politics_of_Desire/revolution_void_-_10_-_scattered_knowledge"
+  },
+  "narration": [
+    "KT 쓰신다면 12월 멤버십부터 열어보세요.",
+    "혜택은 12월 1일부터 31일까지 한 달간 운영됩니다.",
+    "파리바게뜨나 뚜레쥬르 중 한 곳에서 1만 원 이상 사면 4,000원 할인입니다.",
+    "도미노피자는 온라인 주문 후 방문 포장하면 50% 할인이고, 쿠폰은 20만 장 한정입니다.",
+    "스타벅스 아메리카노는 1+1 쿠폰이 10만 장 한정으로 제공됩니다.",
+    "쇼핑라운지는 3만 원 이상 구매 시 5,000원을 더 깎아 줍니다.",
+    "앱에서 내 혜택을 확인하고, 한정 쿠폰은 먼저 받아 두세요.",
+    "저장해 두고 연말 약속 전에 꺼내 쓰세요."
+  ],
+  "cards": []
+}

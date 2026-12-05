@@ -1,0 +1,3 @@
+- 뉴스핌 'KT, 연말 멤버십 혜택 강화…베이커리·외식 최대 50% 할인' (2026-11-30, https://www.newspim.com/news/view/20261130000810)
+- 디지털투데이 'KT, 연말 멤버십 혜택 강화…인기브랜드 최대 50% 할인' (2026-11-30, https://www.digitaltoday.co.kr/news/articleView.html?idxno=719087)
+- 데일리안 'KT멤버십, 크리스마스 케이크부터 피자 반값까지…12월 할인 혜택 확대' (https://www.dailian.co.kr/news/view/1721113)
