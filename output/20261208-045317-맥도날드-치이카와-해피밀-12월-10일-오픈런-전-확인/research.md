@@ -1,0 +1,3 @@
+- 금강일보 '맥도날드, 치이카와 해피밀 토이 출시 예고' (https://www.ggilbo.com/news/articleView.html?idxno=1197919)
+- 로스트아크 인벤 '먼작귀 X 맥도날드 해피밀 국내 상륙' (https://www.inven.co.kr/board/lostark/6271/4360242)
+- 뽐뿌 루리웹 '이달의 해피밀 먼작귀 콜라보 출시 예정 12/10~' (https://bbs.ruliweb.com/nin/board/1020/read/109674)
