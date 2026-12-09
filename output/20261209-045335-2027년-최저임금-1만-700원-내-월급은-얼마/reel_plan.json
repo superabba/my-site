@@ -1,0 +1,32 @@
+{
+  "style": "whiteboard",
+  "label": "화이트보드 설명",
+  "reason": "시급·월 환산액 등 숫자 비교 중심 주제",
+  "duration": 36.27679166666666,
+  "fps": 30,
+  "rate": "+0%",
+  "frames": [
+    3.7,
+    8.74,
+    14.52,
+    20.43,
+    25.82,
+    30.46,
+    34.45
+  ],
+  "music": {
+    "mood": "warm",
+    "track": "warm/kevin-macleod-backed-vibes-clean.m4a",
+    "credit": "🎵 Backed Vibes Clean - Kevin MacLeod (CC BY 3.0, 편집) http://freemusicarchive.org/music/Kevin_MacLeod/Jazz_Sampler/Backed_Vibes_Clean_1973"
+  },
+  "narration": [
+    "내년 최저시급은 1만 700원입니다, 월급으로는 얼마일까요.",
+    "올해보다 380원, 3.7퍼센트 오른 금액입니다.",
+    "주 40시간 일하면 월 209시간 기준 세전 223만 6,300원입니다.",
+    "주 20시간 알바는 주휴를 더해 세전 약 111만 원으로 계산됩니다.",
+    "적용은 1월 1일 근무분부터이고, 연말까지는 올해 금액입니다.",
+    "계약서의 시급과 주휴수당 포함 여부를 꼭 확인하세요.",
+    "저장해 두고, 일하는 가족과 공유해 주세요."
+  ],
+  "cards": []
+}
