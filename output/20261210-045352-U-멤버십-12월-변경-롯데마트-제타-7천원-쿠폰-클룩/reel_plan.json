@@ -1,0 +1,34 @@
+{
+  "style": "blueprint",
+  "label": "청사진 도면",
+  "reason": "제휴사별 조건과 한도를 짚는 안내형 주제",
+  "duration": 41.20377083333332,
+  "fps": 30,
+  "rate": "+0%",
+  "frames": [
+    4.9,
+    10.81,
+    15.73,
+    19.78,
+    24.47,
+    28.24,
+    34.74,
+    39.49
+  ],
+  "music": {
+    "mood": "bright",
+    "track": "bright/josh-woodward-under-the-stairs.m4a",
+    "credit": "🎵 Under the Stairs - Josh Woodward (CC BY 3.0, 편집) http://freemusicarchive.org/music/Josh_Woodward/Breadcrumbs/JoshWoodward-Breadcrumbs-05-UnderTheStairs"
+  },
+  "narration": [
+    "U+멤버십 12월 제휴 혜택이 일부 바뀌었습니다. 결제 전에 확인하세요.",
+    "새 제휴사로 롯데마트 제타가 들어왔고, 전 등급 고객이 대상입니다.",
+    "7만 원 이상 구매하면 7천 원 할인 쿠폰을 쓸 수 있습니다.",
+    "다만 이 쿠폰은 월 1회만 이용할 수 있습니다.",
+    "클룩은 전 상품 할인이 10퍼센트에서 5퍼센트로 낮아졌습니다.",
+    "최대 할인 한도 5만 원은 그대로입니다.",
+    "정리하면 제타 쿠폰은 월 1회, 클룩은 5퍼센트입니다. 앱 공지에서 한 번 더 확인하세요.",
+    "저장해 두시고 결제 전에 꺼내 보세요."
+  ],
+  "cards": []
+}

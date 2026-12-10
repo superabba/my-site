@@ -1,0 +1,2 @@
+- LG유플러스 U+멤버십 공지 '2026년 12월 제휴사 혜택 변경 안내' (lguplus.com/support/service/notice/membership/2541)
+- LG유플러스 U+멤버십 공지 '신규 제휴사 안내' 2026-11-12 등록 (lguplus.com/support/service/notice/membership/2544)
