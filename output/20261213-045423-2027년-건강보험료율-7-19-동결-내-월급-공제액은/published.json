@@ -1,0 +1,41 @@
+{
+  "image_urls": [
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261213-045423-99fea25c/blog_01.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261213-045423-99fea25c/blog_02.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261213-045423-99fea25c/blog_03.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261213-045423-99fea25c/blog_04.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261213-045423-99fea25c/blog_05.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261213-045423-99fea25c/blog_06.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261213-045423-99fea25c/blog_07.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261213-045423-99fea25c/blog_08.jpg"
+  ],
+  "threads_image_urls": [
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261213-045423-99fea25c/frame_01.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261213-045423-99fea25c/frame_02.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261213-045423-99fea25c/frame_03.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261213-045423-99fea25c/frame_04.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261213-045423-99fea25c/frame_05.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261213-045423-99fea25c/frame_06.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261213-045423-99fea25c/frame_07.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261213-045423-99fea25c/frame_08.jpg"
+  ],
+  "video_urls": [
+    "https://cdn.jsdelivr.net/gh/superabba/my-site@5600074e9fa6398e8915cef7dc87c544bca37242/images/20261213-045423-99fea25c/reel.mp4",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261213-045423-99fea25c/reel.mp4"
+  ],
+  "reel_cover_url": "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261213-045423-99fea25c/reel_cover.jpg",
+  "posts": {
+    "reels": {
+      "media_id": "18045563189847489",
+      "permalink": "https://www.instagram.com/reel/Dg4Moi3BM9p/"
+    },
+    "threads": {
+      "media_id": "18115306334338976",
+      "permalink": "https://www.threads.com/@economypub/post/Dg4Mx9_lT7e"
+    },
+    "youtube": {
+      "media_id": "1Cdz4E8bCXk",
+      "permalink": "https://youtube.com/shorts/1Cdz4E8bCXk"
+    }
+  }
+}
