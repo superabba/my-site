@@ -1,0 +1,222 @@
+{
+ "theme": "직장인 재테크",
+ "topic": {
+  "topic": "카카오뱅크 26주적금, 납입액이 늘어나는 구조",
+  "keyword": "카카오뱅크 26주 적금",
+  "angle": "시작 금액별 총 원금과 우대 조건",
+  "why": "연말·연초 저축 시작을 고민하는 직장인이 많아 구조를 알고 가입하게 돕기 위해"
+ },
+ "title": "카카오뱅크 26주적금, 마지막 주엔 얼마?",
+ "mood": "calm",
+ "caption": "카카오뱅크 26주적금은 매주 납입액이 늘어나요. 시작 금액별 총 원금과 우대 조건을 정리했어요. 금리는 앱에서 꼭 확인하세요.",
+ "hashtags": [
+  "카카오뱅크",
+  "26주적금",
+  "적금",
+  "직장인재테크",
+  "사회초년생"
+ ],
+ "visual_style": "cinematic documentary photograph, soft teal and warm amber lighting",
+ "scenes": [
+  {
+   "narration": "여러분 이거 생각보다 사람들 잘 몰라요. 카카오뱅크 26주 적금은 매주 내는 돈이 늘어나요.",
+   "headline": "매주 늘어나는 적금",
+   "keywords": "weekly savings growing, piggy bank",
+   "image_prompt": "Extreme close-up of a small piggy bank with coins stacked in growing columns of increasing height, low angle looking up, dramatic scale contrast, warm light, falling coins with motion blur.",
+   "motion": "pull_out",
+   "chart": null
+  },
+  {
+   "narration": "1천 원으로 시작하면 마지막 26주 차엔 2만 6천 원을 내요.",
+   "headline": "1천원에서 2만6천원",
+   "keywords": "coins rising steps",
+   "image_prompt": "Large foreground coin stack with a staircase of smaller coin stacks rising in the distant background, diagonal composition, soft teal light.",
+   "motion": "tilt_up",
+   "chart": {
+    "type": "compare",
+    "badge": "1천원 시작 기준",
+    "bars": [
+     {
+      "name": "1주 차",
+      "value": 1000,
+      "display": "1천원"
+     },
+     {
+      "name": "26주 차",
+      "value": 26000,
+      "display": "2만 6천원"
+     }
+    ]
+   }
+  },
+  {
+   "narration": "그래서 총 납입 원금은 35만 1천 원이에요.",
+   "headline": "총 원금 35만 1천원",
+   "keywords": "small savings jar",
+   "image_prompt": "High angle looking down at a glass jar filled with coins on a wooden desk, a few coins mid-air falling into it, calm warm lighting.",
+   "motion": "push_in",
+   "chart": {
+    "type": "stat",
+    "badge": "1천원 시작 기준",
+    "left_label": "26주 총 원금",
+    "left": "35만 1천원",
+    "right_label": "마지막 주",
+    "right": "2만 6천원"
+   }
+  },
+  {
+   "narration": "1만 원으로 시작하면 마지막 주 26만 원, 총 351만 원이에요.",
+   "headline": "1만원 시작이면?",
+   "keywords": "stack of banknotes",
+   "image_prompt": "Low angle looking up at a tall neat stack of banknotes beside a small calculator, light streaks, deep teal and amber lighting.",
+   "motion": "pan_left",
+   "chart": {
+    "type": "compare",
+    "badge": "1만원 시작 기준",
+    "bars": [
+     {
+      "name": "1주 차",
+      "value": 10000,
+      "display": "1만원"
+     },
+     {
+      "name": "26주 차",
+      "value": 260000,
+      "display": "26만원"
+     }
+    ]
+   }
+  },
+  {
+   "narration": "큰 돈은 늦게 들어가니까, 이자는 표시 금리보다 적게 느껴져요.",
+   "headline": "이자는 생각보다 적게",
+   "keywords": "late deposits less interest",
+   "image_prompt": "Hourglass with coins falling, large hourglass in foreground and tiny calendar in the distant background, motion blur, moody amber light.",
+   "motion": "tilt_down",
+   "chart": null
+  },
+  {
+   "narration": "일곱 주, 스물여섯 주 연속 자동이체가 우대 조건이에요. 금리는 앱에서 꼭 확인하세요.",
+   "headline": "연속 성공이 핵심",
+   "keywords": "calendar checkmarks",
+   "image_prompt": "Wall calendar with several neat check marks drawn in a row, diagonal composition, wind-blown paper corner, soft light.",
+   "motion": "pan_right",
+   "chart": {
+    "type": "flow",
+    "badge": "우대 조건",
+    "nodes": [
+     {
+      "title": "1~7주",
+      "desc": "연속 자동이체"
+     },
+     {
+      "title": "1~26주",
+      "desc": "연속 자동이체"
+     },
+     {
+      "title": "금리",
+      "desc": "앱에서 확인"
+     }
+    ],
+    "cta": "저장해 두세요"
+   }
+  },
+  {
+   "narration": "저장해 두고, 내게 맞는 시작 금액을 골라 보세요.",
+   "headline": "시작 금액 고르기",
+   "keywords": "smartphone savings",
+   "image_prompt": "Stable centered composition of a smartphone resting on a clean desk next to a small plant and a coin, gentle morning light.",
+   "motion": "push_in",
+   "chart": null
+  }
+ ],
+ "facts": "카카오뱅크 26주적금 (기준: 2026년 12월, 확인일 2026-12-14)\n- 6개월(26주) 만기. 26주적금 서비스 자동이체로만 납입. 기본 단위 1천·2천·3천·5천·1만원 중 선택, 매주 납입액이 기본 단위만큼 늘어남(1천원이면 1주 1,000원, 2주 2,000원, 26주 26,000원). 총 원금은 1천원 시작 351,000원, 1만원 시작 3,510,000원 (뱅크샐러드 정리와 합계 산식 1+2+...+26=351 로 일치).\n- 우대 조건: 1~7주 연속 자동이체 성공 시 1%p, 1~26주 연속 성공 시 추가 2%p (두 출처 일치).\n- 이자는 각 납입금이 계좌에 머문 기간만큼만 붙음. 이자소득세 15.4% 원천징수.\n- 금리 수치: 출처마다 다름(금융상품통합비교공시 정리 사이트는 기본 2%·최고 5%, 뱅크샐러드는 기본 3.5%·최고 7%). 확정할 수 없어 영상·글에는 수치를 쓰지 않고 앱·공시에서 확인하도록 안내.\n출처: 뱅크샐러드 '카카오뱅크 26주 적금 알아보기'(마지막 수정 2026-12-09), 금융상품통합비교공시 정리 페이지(2026년 11월 공시 기준)",
+ "sources": [
+  "https://www.banksalad.com/articles/카카오뱅크-26주-적금-알아보기",
+  "https://www.xn--vj4b13a.com/deposit/product/kakao-bank/카카오뱅크-26주적금/"
+ ],
+ "blog": {
+  "titles": [
+   "카카오뱅크 26주 적금 구조, 가입 전 알아둘 5가지",
+   "26주 적금 총 원금 351만원? 매주 늘어나는 납입액 정리",
+   "카카오뱅크 26주적금 우대조건과 이자가 적게 느껴지는 이유"
+  ],
+  "main_keyword": "카카오뱅크 26주 적금 납입금액",
+  "sub_keywords": [
+   "26주적금 우대금리",
+   "26주적금 총 납입액",
+   "26주적금 빈자리 채우기",
+   "26주적금 이자"
+  ],
+  "meta_description": "카카오뱅크 26주적금은 매주 납입액이 늘어나는 6개월 적금입니다. 시작 금액별 총 원금과 우대 조건, 이자가 적게 느껴지는 이유를 정리했어요.",
+  "intro": "카카오뱅크 26주 적금은 매주 자동이체 금액이 조금씩 늘어나는 6개월짜리 적금이에요. 시작 금액만 정하면 되니 부담이 적어 보이지만, 마지막 주에는 생각보다 큰 금액이 빠져나가요. 가입 전에 시작 금액별 총 원금과 우대 조건, 이자가 붙는 방식을 정리했어요. 금리는 시기마다 바뀔 수 있으니 숫자는 앱에서 꼭 확인하세요.",
+  "sections": [
+   {
+    "heading": "매주 납입액이 늘어나는 구조",
+    "body": "26주 적금은 6개월(26주) 동안 매주 자동이체로만 납입해요. 시작 금액을 1천원, 2천원, 3천원, 5천원, 1만원 중에서 고르면, 매주 그 금액만큼 납입액이 늘어나요. 예를 들어 1천원으로 시작하면 1주 차에 1,000원, 2주 차에 2,000원을 내고 26주 차에는 26,000원을 내요. 처음에는 커피 한 잔 값도 안 되는 돈이라 가볍게 시작할 수 있다는 게 가장 큰 특징이에요.",
+    "image": "scene_01.jpg",
+    "experience_hint": "직접 가입해 본 경험이 있다면 몇 주 차부터 부담이 느껴졌는지 덧붙여 보세요."
+   },
+   {
+    "heading": "시작 금액별 총 원금 계산",
+    "body": "총 원금은 1부터 26까지 더한 351에 시작 금액을 곱하면 돼요. 1천원으로 시작하면 351,000원, 1만원으로 시작하면 3,510,000원이에요. 마지막 주 납입액은 각각 26,000원, 260,000원이고요. 시작 금액이 10배 차이 나면 총 원금도 10배 차이 나니, 내 월급과 고정지출을 먼저 확인하고 정하는 게 좋아요.",
+    "image": "scene_02.jpg",
+    "experience_hint": "내 월 고정지출 대비 마지막 주 납입액이 부담되는지 직접 계산해 본 경험을 적어 보세요."
+   },
+   {
+    "heading": "우대 조건은 연속 성공이 핵심",
+    "body": "우대 조건은 자동이체를 연속으로 성공시키는 방식이에요. 1주 차부터 7주 차까지 연속 성공하면 1%p, 1주 차부터 26주 차까지 연속 성공하면 추가로 2%p의 우대를 받을 수 있어요. 잔액이 부족해 한 번이라도 납입에 실패하면 연속 성공이 끊기니 자동이체일 전날 잔액을 확인해 두세요. 빈자리 채우기로 나중에 채울 수는 있지만, 연속 성공으로 인정되는지는 가입 전에 약관과 앱 안내를 확인하세요.",
+    "image": "scene_06.jpg",
+    "experience_hint": "자동이체 실패를 막기 위해 쓰는 나만의 방법이 있다면 적어 보세요."
+   },
+   {
+    "heading": "이자가 표시 금리보다 적게 느껴지는 이유",
+    "body": "적금 이자는 각 납입금이 계좌에 머문 기간만큼만 붙어요. 26주 적금은 뒤로 갈수록 큰 금액이 들어오고, 그 돈은 만기까지 머무는 기간이 짧아요. 그래서 같은 연 금리라도 처음에 한 번에 넣는 예금보다 실제 이자는 적게 느껴져요. 여기에 이자소득세 15.4%가 원천징수되니, 세후 이자는 더 줄어요. 금리 숫자만 보지 말고 총 원금과 기간을 함께 보세요.",
+    "image": "scene_05.jpg",
+    "experience_hint": "만기 때 실제로 받은 세후 이자를 기록해 두었다면 공유해 보세요."
+   },
+   {
+    "heading": "가입 전 확인할 것",
+    "body": "금리는 출처마다 다르게 정리돼 있어요. 금융상품통합비교공시를 정리한 사이트는 기본 연 2%, 최고 연 5%로, 다른 정리 글은 다른 숫자로 소개해요. 이처럼 시점과 출처에 따라 달라질 수 있으니 가입 직전에 카카오뱅크 앱의 상품 안내와 금융감독원 금융상품통합비교공시에서 직접 확인하세요. 마지막 주 납입액이 부담되지 않는 시작 금액을 고르는 게 가장 중요해요. 이 글은 특정 상품을 추천하는 글이 아니에요.",
+    "image": "scene_07.jpg",
+    "experience_hint": "가입 전에 비교해 본 다른 적금이 있다면 이유와 함께 적어 보세요."
+   }
+  ],
+  "faq": [
+   {
+    "question": "26주 적금은 몇 개월짜리인가요?",
+    "answer": "26주, 약 6개월 만기예요. 만기에는 원금과 이자가 입출금 계좌로 들어가요."
+   },
+   {
+    "question": "1천원으로 시작하면 총 얼마를 넣나요?",
+    "answer": "1주 차 1,000원부터 26주 차 26,000원까지 늘어나 총 원금은 351,000원이에요."
+   },
+   {
+    "question": "납입에 실패하면 어떻게 되나요?",
+    "answer": "우대 조건이 연속 성공을 기준으로 하기 때문에 실패하면 우대를 못 받을 수 있어요. 자세한 조건은 앱의 약관을 확인하세요."
+   }
+  ],
+  "conclusion": "26주 적금은 작게 시작해 저축 습관을 만들기 좋은 구조지만, 뒤로 갈수록 납입액이 커지는 점을 꼭 계산하고 시작하세요. 금리와 우대 조건은 가입 시점의 공시를 직접 확인하는 게 가장 정확해요.",
+  "sources": [
+   "뱅크샐러드 카카오뱅크 26주 적금 알아보기 https://www.banksalad.com/articles/카카오뱅크-26주-적금-알아보기",
+   "금융상품통합비교공시 정리 https://www.xn--vj4b13a.com/deposit/product/kakao-bank/카카오뱅크-26주적금/"
+  ],
+  "tags": [
+   "카카오뱅크",
+   "26주적금",
+   "26주적금",
+   "적금",
+   "적금추천",
+   "직장인재테크",
+   "사회초년생",
+   "재테크",
+   "저축습관",
+   "우대금리",
+   "자동이체",
+   "6개월적금",
+   "적금이자",
+   "짠테크",
+   "월급관리"
+  ]
+ }
+}
