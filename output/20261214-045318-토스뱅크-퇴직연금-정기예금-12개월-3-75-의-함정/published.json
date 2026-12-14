@@ -1,0 +1,37 @@
+{
+  "image_urls": [
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261214-045318-00fbed08/blog_01.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261214-045318-00fbed08/blog_02.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261214-045318-00fbed08/blog_03.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261214-045318-00fbed08/blog_04.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261214-045318-00fbed08/blog_05.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261214-045318-00fbed08/blog_06.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261214-045318-00fbed08/blog_07.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261214-045318-00fbed08/blog_08.jpg"
+  ],
+  "threads_image_urls": [
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261214-045318-00fbed08/frame_01.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261214-045318-00fbed08/frame_02.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261214-045318-00fbed08/frame_03.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261214-045318-00fbed08/frame_04.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261214-045318-00fbed08/frame_05.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261214-045318-00fbed08/frame_06.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261214-045318-00fbed08/frame_07.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261214-045318-00fbed08/frame_08.jpg"
+  ],
+  "video_urls": [
+    "https://cdn.jsdelivr.net/gh/superabba/my-site@f50ee257fb6ea2a7f3af67713c6175510761642e/images/20261214-045318-00fbed08/reel.mp4",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261214-045318-00fbed08/reel.mp4"
+  ],
+  "reel_cover_url": "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261214-045318-00fbed08/reel_cover.jpg",
+  "errors": {
+    "reels": "릴스 영상을 가져오지 못했습니다 — https://cdn.jsdelivr.net/gh/superabba/my-site@f50ee257fb6ea2a7f3af67713c6175510761642e/images/20261214-045318-00fbed08/reel.mp4: 500 {'message': 'An unknown error has occurred.', 'type': 'OAuthException', 'code': 1, 'fbtrace_id': 'AbxOObNx05f1i-gqlyebK5s'} | https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261214-045318-00fbed08/reel.mp4: 500 {'message': 'An unknown error has occurred.', 'type': 'OAuthException', 'code': 1, 'fbtrace_id': 'AlNeGGHc6QdhecSstWD7aBI'}",
+    "threads": "500 {'code': 1, 'message': 'An unknown error occurred', 'error_subcode': 99}"
+  },
+  "posts": {
+    "youtube": {
+      "media_id": "9SnUnNn-_YA",
+      "permalink": "https://youtube.com/shorts/9SnUnNn-_YA"
+    }
+  }
+}
