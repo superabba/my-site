@@ -1,0 +1,3 @@
+- 헤럴드경제 (https://biz.heraldcorp.com/article/10954903, 2026-12-01)
+- 디지털타임스 (https://www.dt.co.kr/article/12098287, 2026-12-01)
+- 메트로서울 (https://www.metroseoul.co.kr/article/20261201500205, 2026-12-01)
