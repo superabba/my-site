@@ -1,0 +1,3 @@
+- 시대일보 (2026-12-11, sidae.com/article/2026121108484715701)
+- 투데이e코노믹 (todayeconomic.com/news/article.html?no=33244)
+- 파이낸셜투데이 (ftoday.co.kr/news/articleView.html?idxno=371801)
