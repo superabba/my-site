@@ -1,0 +1,36 @@
+# 일회성: 영상을 video/<ID> 브랜치로 옮기고 '영상 업로드'를 유튜브만 실행. 끝나면 이 브랜치는 삭제.
+name: oneoff-shorts-20261215-132000-2d5540f9
+on:
+  push:
+    branches: ["oneoff/shorts-20261215-132000-2d5540f9"]
+permissions:
+  contents: write
+  actions: write
+jobs:
+  send:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: 영상 가져와 올리고 업로드 실행
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VIDEO_ID: "20261215-132000-2d5540f9"
+          SRC: https://cdn.uplika.com/ws_0d7e7e8cbdfd4a1d/202612/med_33785c5681e47fa7.mp4
+        run: |
+          set -euo pipefail
+          git init -q out && cd out
+          mkdir -p "videos/$VIDEO_ID"
+          curl -sSfL --retry 3 -o "videos/$VIDEO_ID/video.mp4" "$SRC"
+          test "$(stat -c %s "videos/$VIDEO_ID/video.mp4")" = 25294151
+          cat > "videos/$VIDEO_ID/post.json" <<'JSON'
+          {"title": "개관 1주년 앞둔 국립광주박물관 도자문화관 🏺 #Shorts",
+           "youtube_description": "개관 1주년을 앞둔 국립광주박물관 도자문화관 🏺\n지난해 12월 18일 문을 연 도자문화관에 다녀왔어요.\n빛으로 만나는 도자기부터 달항아리까지, 전시 공간을 둘러봤어요.",
+           "hashtags": ["형제일상", "국립광주박물관", "도자문화관"],
+           "platforms": ["youtube"], "youtube_privacy": "public",
+           "files": {"meta": "video.mp4", "youtube": "video.mp4"}}
+          JSON
+          git config user.name cardbot
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -qm "video: $VIDEO_ID"
+          git push -q "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" "HEAD:refs/heads/video/$VIDEO_ID"
+          gh workflow run video-upload.yml --repo "$GITHUB_REPOSITORY" --ref main -f video_id="$VIDEO_ID"
