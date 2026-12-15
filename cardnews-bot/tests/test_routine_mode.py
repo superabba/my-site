@@ -103,6 +103,45 @@ def test_ingest_builds_the_draft_folder_and_is_idempotent(s, tmp_path):
     assert p.ingest_all(tmp_path / "content") == [folder]
 
 
+def test_retry_failed_reposts_only_the_failed_platform(s, tmp_path, monkeypatch):
+    from cardbot import pipeline
+
+    calls, broken = [], {"threads"}
+
+    class Pub:
+        def __init__(self, name): self.name, self.needs_video = name, False
+        def publish(self, assets, text):
+            calls.append(self.name)
+            if self.name in broken:
+                raise RuntimeError("500")
+            return PublishResult(platform=self.name, media_id=f"{self.name}-1", permalink=f"https://x/{self.name}")
+
+    class Host:
+        def upload(self, files, folder): return [f"https://cdn.example.com/{f.name}" for f in files]
+        def candidates(self, url): return [url]
+
+    monkeypatch.setattr(pipeline, "make_publishers", lambda st: [Pub(n) for n in st.platforms])
+    monkeypatch.setattr(pipeline, "make_host", lambda st: Host())
+    p = Pipeline(s, store=Store(tmp_path / "data" / "cardbot.db"))
+    folder = p.ingest(make_content(tmp_path / "content", "20261116-1357-a"))
+    p.run_once(publish=True)
+    assert p.done_today(True)
+
+    calls.clear()
+    assert p.retry_failed() == [folder] and calls == ["threads"]  # 또 실패: 기록을 남기고 다음 실행에서 다시
+    assert p.failures
+
+    calls.clear()
+    p.failures.clear()
+    broken.clear()
+    assert p.retry_failed() == [folder] and calls == ["threads"] and not p.failures
+    meta = json.loads((folder / "published.json").read_text(encoding="utf-8"))
+    assert set(meta["posts"]) == {"instagram", "threads"} and not meta["errors"]
+
+    calls.clear()
+    assert p.retry_failed() == [] and calls == []
+
+
 def test_choose_style_avoids_recent_and_beat_styles():
     topic = TopicIdea(title="t", keyword="k", angle="a", hook="h", why_now="w", score=1, risk="")
     card = CardNews(slides=[], caption="", hashtags=[], threads_text="", sources=[])

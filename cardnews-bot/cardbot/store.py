@@ -78,6 +78,13 @@ class Store:
         ).fetchone()
         return row is not None
 
+    def folders_posted_since(self, since: datetime) -> list[str]:
+        rows = self.db.execute(
+            "SELECT DISTINCT folder FROM posts WHERE media_id IS NOT NULL AND created_at >= ? AND folder != ''",
+            (since.isoformat(timespec="seconds"),),
+        )
+        return [r["folder"] for r in rows]
+
     def posts_for_insights(self, max_age_days: int = 30) -> list[sqlite3.Row]:
         since = (datetime.now() - timedelta(days=max_age_days)).isoformat()
         return list(

@@ -148,6 +148,9 @@ def cmd_auto(s, a):
         return
     p = _pipeline(s)
     if a.daily and p.done_today(publish):
+        if publish and p.retry_failed():
+            _exit_on_failures(p)
+            return
         log.info("오늘(KST) 이미 %s 건너뜁니다", "게시해서" if publish else "초안을 만들어서")
         return
     while True:
