@@ -122,7 +122,7 @@ python -m cardbot refresh-token instagram   # 장기 토큰(60일) 갱신
 
 ### GitHub Actions로 자동 운영 (PC 없이)
 
-`.github/workflows/cardnews.yml`은 하루 1번 게시합니다. GitHub 예약(`schedule`)은 몇 시간씩 늦거나 빠지므로, 정시 실행은 [cron-job.org](https://cron-job.org)가 매일 KST 15:05에 GitHub API로 `workflow_dispatch`(action=`auto`)를 호출해 깨웁니다. 워크플로 안의 KST 19:05 예약은 예비이며, `auto`는 오늘(KST) 이미 게시했거나(`--daily`) KST 15~23시가 아니면(`--hours 15-23`) 건너뜁니다.
+`.github/workflows/cardnews.yml`은 하루 1번 게시합니다. GitHub 예약(`schedule`)은 몇 시간씩 늦거나 빠지므로, 정시 실행은 [cron-job.org](https://cron-job.org)가 매일 KST 15:05에 GitHub API로 `workflow_dispatch`(action=`auto`)를 호출해 깨웁니다. 워크플로 안의 KST 19:05 예약은 예비이며, `auto`는 오늘(KST) 이미 게시했거나(`--daily`) KST 15~23시가 아니면(`--hours 15-23`) 건너뜁니다. 다만 오늘 게시에서 일부 채널만 실패했으면, 건너뛰기 전에 실패한 채널만 다시 올립니다.
 
 cron-job.org 설정: URL `https://api.github.com/repos/<owner>/<repo>/actions/workflows/cardnews.yml/dispatches`, 방식 POST, 본문 `{"ref":"main","inputs":{"action":"auto"}}`, 헤더 `Authorization: Bearer <토큰>`, `Accept: application/vnd.github+json`, `Content-Type: application/json`. 토큰은 이 저장소만, **Actions: Read and write** 권한만 준 fine-grained 토큰을 쓰세요.
 발행 이력 DB·초안·게시용 이미지는 코드와 분리된 **`cardbot-data` 브랜치**에 자동 커밋되어 다음 실행에 이어집니다.
