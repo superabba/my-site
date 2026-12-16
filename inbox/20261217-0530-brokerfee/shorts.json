@@ -1,0 +1,200 @@
+{
+ "theme": "부동산·청약·전월세",
+ "topic": {
+  "topic": "전월세 중개보수 상한과 월세 환산법",
+  "keyword": "전월세 복비 계산",
+  "angle": "거래금액 구간과 월세 곱하기 100 계산",
+  "why": "계약 전 직접 계산해 확인할 수 있는 상시 필요 정보"
+ },
+ "title": "전월세 복비 계산법, 월세는 곱하기 100",
+ "mood": "calm",
+ "caption": "전세는 보증금, 월세는 보증금에 월세 곱하기 100으로 거래금액을 잡아요. 구간별 복비 상한을 예시로 정리했어요.",
+ "hashtags": [
+  "복비",
+  "중개수수료",
+  "전월세",
+  "월세",
+  "전세"
+ ],
+ "visual_style": "cinematic documentary photograph, warm amber and deep navy lighting",
+ "scenes": [
+  {
+   "narration": "기준 하나만 기억하세요. 복비는 거래금액 구간으로 정해져요.",
+   "headline": "복비 기준 하나",
+   "keywords": "apartment keys",
+   "image_prompt": "Extreme close-up of a brass apartment key with a small tag in the foreground, a blurred row of apartment doors far behind, dramatic scale contrast, warm hallway light",
+   "motion": "push_in",
+   "chart": null
+  },
+  {
+   "narration": "전세 3억 원이면 상한요율이 0.3퍼센트라서 복비는 최대 90만 원이에요.",
+   "headline": "전세 3억은 90만",
+   "keywords": "contract desk",
+   "image_prompt": "High angle looking down at a lease contract on a wooden desk with a pen and flying paper sheets, soft window light, motion blur",
+   "motion": "tilt_down",
+   "chart": {
+    "type": "stat",
+    "badge": "전세 3억 원 기준",
+    "left_label": "상한요율",
+    "left": "0.3%",
+    "right_label": "복비 상한",
+    "right": "90만 원"
+   }
+  },
+  {
+   "narration": "월세는 보증금에 월세 곱하기 100을 더한 금액이 거래금액이에요.",
+   "headline": "월세는 곱하기 100",
+   "keywords": "calculator rent",
+   "image_prompt": "Low angle looking up at a large calculator in the foreground with a small apartment building in the distant background, diagonal composition, cool morning light",
+   "motion": "pan_left",
+   "chart": {
+    "type": "flow",
+    "badge": "월세 거래금액",
+    "nodes": [
+     {
+      "title": "보증금",
+      "desc": "그대로 더함"
+     },
+     {
+      "title": "월세×100",
+      "desc": "월세에 곱함"
+     },
+     {
+      "title": "거래금액",
+      "desc": "요율 적용"
+     }
+    ],
+    "cta": "저장해 두세요"
+   }
+  },
+  {
+   "narration": "보증금 1억에 월세 50만 원이면 1억 5천만 원이라 상한은 45만 원이에요.",
+   "headline": "월세 50만이면 45만",
+   "keywords": "coins stack",
+   "image_prompt": "Diagonal composition of a tall stack of coins and a small house model, falling coins with light streaks, warm amber lighting",
+   "motion": "push_in",
+   "chart": null
+  },
+  {
+   "narration": "합계가 5천만 원 미만이면 월세에 100 대신 70을 곱해요.",
+   "headline": "5천만 미만은 70배",
+   "keywords": "small calculator",
+   "image_prompt": "Large foreground wooden house key and a tiny distant city skyline, wind-blown paper receipts, dramatic dusk light",
+   "motion": "pan_right",
+   "chart": {
+    "type": "stat",
+    "badge": "합계 5천만 원 미만",
+    "left_label": "기본",
+    "left": "월세×100",
+    "right_label": "5천만 미만",
+    "right": "월세×70"
+   }
+  },
+  {
+   "narration": "이 금액은 상한이라 협의할 수 있고, 부가세는 따로 붙어요.",
+   "headline": "상한일 뿐, 협의 가능",
+   "keywords": "handshake desk",
+   "image_prompt": "Two hands over a table with a contract and a mug, shot from a low angle, warm cafe light, shallow depth of field, no faces",
+   "motion": "pull_out",
+   "chart": null
+  },
+  {
+   "narration": "계약 전에 거래금액부터 계산해 보세요. 저장하고 팔로우해 두세요.",
+   "headline": "거래금액부터 계산",
+   "keywords": "house keys night",
+   "image_prompt": "Stable centered composition of a house key resting on a folded contract, soft navy and gold light, calm mood",
+   "motion": "push_in",
+   "chart": null
+  }
+ ],
+ "facts": "서울특별시 서울부동산정보광장과 경기도 부동산 중개보수 안내에 따르면 주택 임대차 중개보수 상한요율은 거래금액 5천만 원 미만 0.5퍼센트(한도 20만 원), 5천만 원 이상 1억 원 미만 0.4퍼센트(한도 30만 원), 1억 원 이상 6억 원 미만 0.3퍼센트(한도 없음), 6억 원 이상 12억 원 미만 0.4퍼센트, 12억 원 이상 15억 원 미만 0.5퍼센트, 15억 원 이상 0.6퍼센트이다. 보증금 외에 월차임이 있으면 거래금액은 보증금에 월차임의 100배를 더해 계산하고(공인중개사법 시행규칙 제20조제5항), 합계가 5천만 원 미만이면 100배 대신 70배를 곱한다. 중개보수는 상한 안에서 협의하며 부가가치세는 별도이다. 예: 전세 3억 원은 0.3퍼센트로 상한 90만 원. 보증금 1억 원에 월세 50만 원은 1억 5천만 원이라 상한 45만 원. 서울은 조례(2021년 12월 30일 시행), 경기도는 조례(2022년 3월 4일 시행) 기준이며 지자체 조례를 확인해야 한다.",
+ "sources": [
+  "https://land.seoul.go.kr/land/broker/brokerageCommission.do",
+  "https://gris.gg.go.kr/reb/selectRebRateView.do"
+ ],
+ "blog": {
+  "titles": [
+   "전월세 복비 계산법, 보증금 구간과 월세 곱하기 100",
+   "전세·월세 중개수수료 상한 정리, 계약 전 계산해 보세요",
+   "월세 복비 계산, 5천만 원 미만은 70배? 한 번에 정리"
+  ],
+  "main_keyword": "전월세 중개보수 계산",
+  "sub_keywords": [
+   "복비 계산",
+   "중개수수료 상한",
+   "월세 환산",
+   "전세 복비"
+  ],
+  "meta_description": "전세와 월세 복비 상한을 거래금액 구간별로 정리하고, 월세는 보증금에 월세 곱하기 100으로 계산하는 방법과 5천만 원 미만 70배 규칙을 예시로 설명합니다.",
+  "intro": "전월세 계약을 앞두면 복비가 얼마인지 궁금해집니다. 주택 임대차 중개보수는 거래금액 구간별 상한요율로 정해지고, 월세는 보증금에 월세 곱하기 100을 더해 계산해요. 이 글에서는 중개보수 계산법을 예시와 함께 차근차근 정리했습니다.",
+  "sections": [
+   {
+    "heading": "복비 상한은 거래금액 구간으로 정해져요",
+    "body": "주택 임대차 중개보수는 거래금액에 따라 상한요율이 달라집니다. 서울시와 경기도 안내 기준으로 5천만 원 미만은 0.5퍼센트에 한도 20만 원, 5천만 원 이상 1억 원 미만은 0.4퍼센트에 한도 30만 원, 1억 원 이상 6억 원 미만은 0.3퍼센트입니다. 6억 원 이상부터는 구간이 올라갈수록 0.4퍼센트, 0.5퍼센트, 0.6퍼센트로 요율이 높아져요. 한도액이 있는 구간에서는 협의해도 그 금액을 넘을 수 없습니다.",
+    "image": "scene_01.jpg",
+    "experience_hint": "계약하면서 복비를 계산해 본 경험이 있다면 한 문장 덧붙여 보세요."
+   },
+   {
+    "heading": "전세는 보증금이 곧 거래금액이에요",
+    "body": "전세는 계산이 가장 단순합니다. 보증금 3억 원이라면 1억 원 이상 6억 원 미만 구간이라 0.3퍼센트가 적용되고, 상한은 90만 원입니다. 보증금 5억 원이라면 상한은 150만 원이 되겠죠. 다만 이 금액은 어디까지나 받을 수 있는 최대치이고, 실제 금액은 중개사와 협의해 정해요.",
+    "image": "scene_02.jpg",
+    "experience_hint": "계약하면서 복비를 계산해 본 경험이 있다면 한 문장 덧붙여 보세요."
+   },
+   {
+    "heading": "월세는 보증금에 월세 곱하기 100을 더해요",
+    "body": "보증금 외에 월세가 있는 계약은 보증금에 월세의 100배를 더한 금액을 거래금액으로 봅니다. 예를 들어 보증금 1억 원에 월세 50만 원이면 1억 5천만 원이고, 0.3퍼센트를 적용하면 상한은 45만 원이에요. 이 환산 방식은 공인중개사법 시행규칙에 근거한 것으로 서울시와 경기도 안내에 같은 내용이 나옵니다.",
+    "image": "scene_03.jpg",
+    "experience_hint": "계약하면서 복비를 계산해 본 경험이 있다면 한 문장 덧붙여 보세요."
+   },
+   {
+    "heading": "합계가 5천만 원 미만이면 70배로 계산해요",
+    "body": "보증금과 월세 100배를 더한 금액이 5천만 원 미만이라면 100배 대신 월세에 70배를 곱해 다시 계산합니다. 소액 월세 계약에서 복비가 과하게 나오지 않도록 한 장치로 이해하시면 쉬워요. 이 경우에는 새로 계산한 금액이 속한 구간의 요율과 한도를 적용합니다. 계약 전에 중개사에게 어떤 방식으로 계산했는지 물어보면 확인하기 좋습니다.",
+    "image": "scene_04.jpg",
+    "experience_hint": "계약하면서 복비를 계산해 본 경험이 있다면 한 문장 덧붙여 보세요."
+   },
+   {
+    "heading": "계약 전에 확인할 점",
+    "body": "첫째, 거래금액을 먼저 계산해 보고 구간을 확인하세요. 둘째, 부가가치세는 중개보수와 별도로 붙을 수 있습니다. 셋째, 요율은 지자체 조례를 따르므로 계약하는 지역 시청이나 구청 안내로 최종 확인하는 것이 안전해요. 상한을 넘는 금액을 요구받았다면 먼저 근거를 물어보고, 필요하면 관할 지자체에 문의하세요.",
+    "image": "scene_07.jpg",
+    "experience_hint": "계약하면서 복비를 계산해 본 경험이 있다면 한 문장 덧붙여 보세요."
+   }
+  ],
+  "faq": [
+   {
+    "question": "복비는 무조건 상한까지 내야 하나요?",
+    "answer": "아닙니다. 상한은 받을 수 있는 최대치이고, 상한 안에서 중개사와 협의해 정합니다."
+   },
+   {
+    "question": "부가세도 상한에 포함되나요?",
+    "answer": "서울시와 경기도 안내에 중개보수의 부가가치세는 별도로 표시되어 있어요. 계약 전에 부가세 포함 여부를 확인하세요."
+   },
+   {
+    "question": "지역마다 요율이 다른가요?",
+    "answer": "요율은 지자체 조례로 정해집니다. 이 글의 구간은 서울시와 경기도 안내 기준이므로 다른 지역은 해당 시청이나 구청 안내를 확인하세요."
+   }
+  ],
+  "conclusion": "복비는 거래금액 구간을 알면 직접 계산해 볼 수 있습니다. 전세는 보증금, 월세는 보증금에 월세 곱하기 100을 더한 금액이 기준이고, 합계가 5천만 원 미만이면 70배를 씁니다. 계약 전에 계산해 두면 협의할 때 든든해요.",
+  "sources": [
+   "서울부동산정보광장 https://land.seoul.go.kr/land/broker/brokerageCommission.do",
+   "경기도 부동산 중개보수 요율 안내 https://gris.gg.go.kr/reb/selectRebRateView.do"
+  ],
+  "tags": [
+   "복비",
+   "중개수수료",
+   "중개보수",
+   "전세",
+   "월세",
+   "전월세",
+   "복비계산",
+   "부동산중개",
+   "월세환산",
+   "임대차",
+   "이사",
+   "계약",
+   "세입자",
+   "주거",
+   "재테크",
+   "경제주막"
+  ]
+ }
+}
