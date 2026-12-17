@@ -1,269 +1,273 @@
 {
- "collected_at": "2026-12-17T00:33:34+09:00",
+ "collected_at": "2026-12-17T20:10:35+09:00",
  "signals": [
   {
-   "keyword": "압구정 현대 3 차 아파트",
+   "keyword": "장윤정",
    "source": "google_trends",
    "traffic": 2000,
    "context": [
-    "[장혜원의 부동산현장] 압구정 38억·아리팍 48억…강남 부촌 덮친 ‘급급매’",
-    "60억 하던 아파트가 40억…마음 상한 집주인들 급기야 [현장+]",
-    "63억 찍었던 반포 '아리팍'이 45억…세금 부담에 호가 뚝"
+    "'딸 언급하며 3천만원 사기' 장윤정 모친 항소심 기각",
+    "‘투자 사기’ 장윤정 모친, 항소심도 징역 10개월…“가족에 정말 잘못했다”",
+    "장윤정 어머니 투자 사기 실형 유지…법원, 검찰·피고인 항소 모두 기각"
    ],
-   "url": "https://m.ekn.kr/view.php?key=20261215020163445",
-   "line": "- [google_trends] 압구정 현대 3 차 아파트 (규모: 2,000+) — [장혜원의 부동산현장] 압구정 38억·아리팍 48억…강남 부촌 덮친 ‘급급매’ / 60억 하던 아파트가 40억…마음 상한 집주인들 급기야 [현장+] / 63억 찍었던 반포 '아리팍'이 45억…세금 부담에 호가 뚝"
+   "url": "https://www.yna.co.kr/view/AKR20261217131600004",
+   "line": "- [google_trends] 장윤정 (규모: 2,000+) — '딸 언급하며 3천만원 사기' 장윤정 모친 항소심 기각 / ‘투자 사기’ 장윤정 모친, 항소심도 징역 10개월…“가족에 정말 잘못했다” / 장윤정 어머니 투자 사기 실형 유지…법원, 검찰·피고인 항소 모두 기각"
   },
   {
-   "keyword": "대학",
+   "keyword": "ตรวจหวย",
+   "source": "google_trends",
+   "traffic": 1000,
+   "context": [
+    "LIVE ชมถ่ายทอดสด ผลการออกสลากกินแบ่งรัฐบาล 17 ธันวาคม 2569",
+    "ตรวจหวย 17/12/69 ผลสลากกินแบ่งรัฐบาล ตรวจลอตเตอรี่ 17 ธ.ค. 69",
+    "ผลรางวัลสลากกินแบ่งรัฐบาลงวดประจำวันที่ 16 ธันวาคม 2569 | THE ROOM 44 CHANNEL"
+   ],
+   "url": "https://www.thairath.co.th/lottery/news/2978691",
+   "line": "- [google_trends] ตรวจหวย (규모: 1,000+) — LIVE ชมถ่ายทอดสด ผลการออกสลากกินแบ่งรัฐบาล 17 ธันวาคม 2569 / ตรวจหวย 17/12/69 ผลสลากกินแบ่งรัฐบาล ตรวจลอตเตอรี่ 17 ธ.ค. 69 / ผลรางวัลสลากกินแบ่งรัฐบาลงวดประจำวันที่ 16 ธันวาคม 2569 | THE ROOM 44 CHANNEL"
+  },
+  {
+   "keyword": "005930",
+   "source": "google_trends",
+   "traffic": 1000,
+   "context": [],
+   "url": "",
+   "line": "- [google_trends] 005930 (규모: 1,000+)"
+  },
+  {
+   "keyword": "앤트로픽",
+   "source": "google_trends",
+   "traffic": 1000,
+   "context": [
+    "앤스로픽, 매출 45배 폭증에 AI 제품군 확장…목표가 170달러-파이퍼샌들러",
+    "앤트로픽, '페이블 넥스트' 루머로 1.7% 상승",
+    "[김대호 진단] 나스닥 100지수 개편... 주목할 점"
+   ],
+   "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04765846645679176",
+   "line": "- [google_trends] 앤트로픽 (규모: 1,000+) — 앤스로픽, 매출 45배 폭증에 AI 제품군 확장…목표가 170달러-파이퍼샌들러 / 앤트로픽, '페이블 넥스트' 루머로 1.7% 상승 / [김대호 진단] 나스닥 100지수 개편... 주목할 점"
+  },
+  {
+   "keyword": "주식시장",
+   "source": "google_trends",
+   "traffic": 1000,
+   "context": [
+    "코스피, 반도체주 급등 힘입어 2% 상승 마감‥5,100선 회복",
+    "잇단 호재에 반도체주 강세…코스피 5,153 마감",
+    "상승 마감한 국내 증시"
+   ],
+   "url": "https://imnews.imbc.com/news/2026/econo/article/10001330_36932.html",
+   "line": "- [google_trends] 주식시장 (규모: 1,000+) — 코스피, 반도체주 급등 힘입어 2% 상승 마감‥5,100선 회복 / 잇단 호재에 반도체주 강세…코스피 5,153 마감 / 상승 마감한 국내 증시"
+  },
+  {
+   "keyword": "2030 년 fifa 월드컵",
+   "source": "google_trends",
+   "traffic": 1000,
+   "context": [
+    "2030 월드컵 6개 개최국 모두 자동 출전‥아시아는 8+1장 유지",
+    "\"중국이 월드컵 간다고? 2030년도 불가능!\" FIFA, 다음 월드컵도 48개국 체제 유지…아시아 티켓 8장 확정",
+    "2030년 월드컵 본선, 64개국 아닌 48개국으로 치른다…유럽이 확대 반대"
+   ],
+   "url": "https://imnews.imbc.com/news/2026/sports/article/10001375_36946.html",
+   "line": "- [google_trends] 2030 년 fifa 월드컵 (규모: 1,000+) — 2030 월드컵 6개 개최국 모두 자동 출전‥아시아는 8+1장 유지 / \"중국이 월드컵 간다고? 2030년도 불가능!\" FIFA, 다음 월드컵도 48개국 체제 유지…아시아 티켓 8장 확정 / 2030년 월드컵 본선, 64개국 아닌 48개국으로 치른다…유럽이 확대 반대"
+  },
+  {
+   "keyword": "울산 현대모비스 대 원주 db",
    "source": "google_trends",
    "traffic": 500,
    "context": [
-    "대학생 구독료 부담 없이 생성형 AI 이용··· ‘대학생 AI 공동구독 지원사업’ 추진 : 네이버 블로그",
-    "교육부, 문과·예체능 AI 교육에 132억원 투입…지원 대학 40곳으로 확대",
-    "동국대 WISE캠퍼스 교양서 전공까지 'AI 활용 전공학습' 수기 공모전"
+    "◇오늘의 경기(17일)",
+    "[사진] 이승현, 골밑 돌파 성공",
+    "[AI프리뷰] 17일 KBL 현대모비스-DB전, 베즐리 vs 엘런슨…내외곽 화력 대결"
    ],
-   "url": "https://blog.naver.com/PostView.naver?blogId=mcst_pr&logNo=224517255192&redirect=Dlog",
-   "line": "- [google_trends] 대학 (규모: 500+) — 대학생 구독료 부담 없이 생성형 AI 이용··· ‘대학생 AI 공동구독 지원사업’ 추진 : 네이버 블로그 / 교육부, 문과·예체능 AI 교육에 132억원 투입…지원 대학 40곳으로 확대 / 동국대 WISE캠퍼스 교양서 전공까지 'AI 활용 전공학습' 수기 공모전"
-  },
-  {
-   "keyword": "이재명",
-   "source": "google_trends",
-   "traffic": 500,
-   "context": [
-    "‘바닥이 안 보인다’, 이재명 정부 레임덕 위기···“대통령 스타일·국정기조 전환해야”",
-    "1년 반 만에 尹 따라잡은 李 지지율…'신뢰 회복' 숙제로",
-    "대통령 20%대 지지율 잇따라‥여당 \"국민들 따끔한 질책\""
-   ],
-   "url": "https://www.khan.co.kr/article/202612161755001",
-   "line": "- [google_trends] 이재명 (규모: 500+) — ‘바닥이 안 보인다’, 이재명 정부 레임덕 위기···“대통령 스타일·국정기조 전환해야” / 1년 반 만에 尹 따라잡은 李 지지율…'신뢰 회복' 숙제로 / 대통령 20%대 지지율 잇따라‥여당 \"국민들 따끔한 질책\""
-  },
-  {
-   "keyword": "서유정",
-   "source": "google_trends",
-   "traffic": 500,
-   "context": [
-    "‘50세 싱글맘’ 서유정 눈물 “홀로 육아…힘들다 버겁다”",
-    "'50세 싱글맘' 서유정 \"육아는 가족과 함께 해야 한다더니…\"",
-    "'50세 싱글맘' 서유정 \"육아는 가족이 함께 해야..매일같이 혼자\"[핫피플]"
-   ],
-   "url": "https://sports.donga.com/ent/article/all/20261216/135209982/1",
-   "line": "- [google_trends] 서유정 (규모: 500+) — ‘50세 싱글맘’ 서유정 눈물 “홀로 육아…힘들다 버겁다” / '50세 싱글맘' 서유정 \"육아는 가족과 함께 해야 한다더니…\" / '50세 싱글맘' 서유정 \"육아는 가족이 함께 해야..매일같이 혼자\"[핫피플]"
-  },
-  {
-   "keyword": "비야디",
-   "source": "google_trends",
-   "traffic": 200,
-   "context": [
-    "美의회 中자동차 빗장에 비야디 공장 기로…\"1천명 고용 어쩌나\"",
-    "中 빗장 강화하는 美·EU…추격 시간 확보한 K-車·배터리 - 경제 | 기사",
-    "[중국 특징주] \"중국차 금지법\" 미 하원 통과…BYD 버스 공장 '불똥'"
-   ],
-   "url": "https://www.yna.co.kr/view/AKR20261215146700009",
-   "line": "- [google_trends] 비야디 (규모: 200+) — 美의회 中자동차 빗장에 비야디 공장 기로…\"1천명 고용 어쩌나\" / 中 빗장 강화하는 美·EU…추격 시간 확보한 K-車·배터리 - 경제 | 기사 / [중국 특징주] \"중국차 금지법\" 미 하원 통과…BYD 버스 공장 '불똥'"
-  },
-  {
-   "keyword": "정유미",
-   "source": "google_trends",
-   "traffic": 200,
-   "context": [
-    "정유미, 왼손 약지 반지 ♥강타와 '커플링'이었다..\"7년 열애, 결혼설 사실무근\" [공식입장]",
-    "‘7년째 장기 연애’ 정유미-강타, 또 결혼설 불거져",
-    "[엔터, 지금 뉴시스] 정유미♥강타 드디어 결혼?…약지 반지에 '술렁'"
-   ],
-   "url": "https://www.chosun.com/entertainments/broadcast/2026/12/16/GQ4WGZBWHBSTCNZRMZQTONLCMY/",
-   "line": "- [google_trends] 정유미 (규모: 200+) — 정유미, 왼손 약지 반지 ♥강타와 '커플링'이었다..\"7년 열애, 결혼설 사실무근\" [공식입장] / ‘7년째 장기 연애’ 정유미-강타, 또 결혼설 불거져 / [엔터, 지금 뉴시스] 정유미♥강타 드디어 결혼?…약지 반지에 '술렁'"
+   "url": "https://www.yna.co.kr/view/AKR20261216186200007",
+   "line": "- [google_trends] 울산 현대모비스 대 원주 db (규모: 500+) — ◇오늘의 경기(17일) / [사진] 이승현, 골밑 돌파 성공 / [AI프리뷰] 17일 KBL 현대모비스-DB전, 베즐리 vs 엘런슨…내외곽 화력 대결"
   },
   {
    "keyword": "배두나",
    "source": "google_trends",
-   "traffic": 200,
+   "traffic": 500,
    "context": [
-    "배두나 \"한물 갔으니 시집이나 가라\" 막말에 충격... \"내 안목 의심해\"(유퀴즈)",
-    "“배우로 한물 갔으니 시집이나 가라” 배두나, 할리우드 진출 전 상처 고백",
-    "배두나, “한물갔으니 결혼이나 해라” 상처 고백"
+    "배두나, 중견 배우 되어 말투 바뀌었다···유재석 \"나도 모르는 내가 생겨\"('유퀴즈')",
+    "\"INFP 셋 모이면 우울\" 배두나, 이준혁 폭로에 벼르다 '반격'",
+    "“배우로 한물 갔으니 시집이나 가라” 배두나, 할리우드 진출 전 상처 고백"
    ],
-   "url": "https://www.chosun.com/entertainments/broadcast/2026/12/16/GE3WCY3CMRRDGZBVMZQWMNZQG4/",
-   "line": "- [google_trends] 배두나 (규모: 200+) — 배두나 \"한물 갔으니 시집이나 가라\" 막말에 충격... \"내 안목 의심해\"(유퀴즈) / “배우로 한물 갔으니 시집이나 가라” 배두나, 할리우드 진출 전 상처 고백 / 배두나, “한물갔으니 결혼이나 해라” 상처 고백"
+   "url": "https://www.koreadaily.com/article/20261216050332733",
+   "line": "- [google_trends] 배두나 (규모: 500+) — 배두나, 중견 배우 되어 말투 바뀌었다···유재석 \"나도 모르는 내가 생겨\"('유퀴즈') / \"INFP 셋 모이면 우울\" 배두나, 이준혁 폭로에 벼르다 '반격' / “배우로 한물 갔으니 시집이나 가라” 배두나, 할리우드 진출 전 상처 고백"
   },
   {
-   "keyword": "너구리",
+   "keyword": "창",
    "source": "google_trends",
    "traffic": 200,
    "context": [
-    "너구리 중성화시키고 유해동물 지정 건의?",
-    "‘너구리 비상’ 송도… 공원-아파트 곳곳 출몰",
-    "양산 도심 너구리 출몰 잇따라…개선충 감염 주의"
+    "'스즈메의 문단속' 신카이 마코토 5년 만에 '창' 들고 온다",
+    "신카이 마코토 5년 만의 신작 '창' 공개…이나가키 쿠루미 주연",
+    "신카이 마코토 감독, 5년 만에 돌아온다…신작 ‘창’ 공개"
    ],
-   "url": "https://edata.ekn.kr/article/view/ekn202612090013",
-   "line": "- [google_trends] 너구리 (규모: 200+) — 너구리 중성화시키고 유해동물 지정 건의? / ‘너구리 비상’ 송도… 공원-아파트 곳곳 출몰 / 양산 도심 너구리 출몰 잇따라…개선충 감염 주의"
+   "url": "https://www.newsis.com/view/NISX20261217_0003913468",
+   "line": "- [google_trends] 창 (규모: 200+) — '스즈메의 문단속' 신카이 마코토 5년 만에 '창' 들고 온다 / 신카이 마코토 5년 만의 신작 '창' 공개…이나가키 쿠루미 주연 / 신카이 마코토 감독, 5년 만에 돌아온다…신작 ‘창’ 공개"
   },
   {
-   "keyword": "정읍시",
+   "keyword": "india national cricket team vs sri lanka national cricket team",
    "source": "google_trends",
-   "traffic": 200,
+   "traffic": 100,
    "context": [
-    "이학수 정읍시장, 민생지원금 지급 등 재정방향 발표",
-    "정읍시, 전 시민에 민생지원금 30만원 지급",
-    "이학수 정읍시장 \"아낀 예산 다시 시민에게\"…민생지원금 지급 계획 밝혀"
+    "Ind vs SL 2nd ODI LIVE - Rohit's 179, defensive bowling levels the series",
+    "Freed of captaincy, India's Rohit stakes his claim for last shot at World Cup glory",
+    "Cricbuzz Comm Box: Rohit and Gill put on a show!"
    ],
-   "url": "https://www.newsis.com/view/NISX20261216_0003911406",
-   "line": "- [google_trends] 정읍시 (규모: 200+) — 이학수 정읍시장, 민생지원금 지급 등 재정방향 발표 / 정읍시, 전 시민에 민생지원금 30만원 지급 / 이학수 정읍시장 \"아낀 예산 다시 시민에게\"…민생지원금 지급 계획 밝혀"
+   "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/live-match-blog",
+   "line": "- [google_trends] india national cricket team vs sri lanka national cricket team (규모: 100+) — Ind vs SL 2nd ODI LIVE - Rohit's 179, defensive bowling levels the series / Freed of captaincy, India's Rohit stakes his claim for last shot at World Cup glory / Cricbuzz Comm Box: Rohit and Gill put on a show!"
   },
   {
-   "keyword": "금융감독원",
-   "source": "google_trends",
-   "traffic": 200,
-   "context": [
-    "AI 해킹 잇따르자…전자금융업자 20여곳 24시간 무상 관제",
-    "오늘의 인사-문화체육관광부 외",
-    "'大금감원' 이찬진 원장, 역대 최대 규모로 조직·인원 확대"
-   ],
-   "url": "https://www.yna.co.kr/view/AKR20261216099200002",
-   "line": "- [google_trends] 금융감독원 (규모: 200+) — AI 해킹 잇따르자…전자금융업자 20여곳 24시간 무상 관제 / 오늘의 인사-문화체육관광부 외 / '大금감원' 이찬진 원장, 역대 최대 규모로 조직·인원 확대"
-  },
-  {
-   "keyword": "‘시국선언문 복붙 발언’ 하루 만에 “사과”…탄핵 역풍에 몸낮춘 민주 - 한겨레",
+   "keyword": "[사설] 탄핵 불신·반감 키우는 민주당의 거듭된 설화 - 한겨레",
    "source": "google_news",
    "traffic": 0,
    "context": [],
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YZ1dtNmJSTG9ucXMwSkdUNF9VSGlObEJZZW5jNnBKQTlnQU5vdDl2SlF1THNRbjRuRUpzYzBMekdRXzVmaHp5N0RGR3l3Z0I5TEt1NlJiNmRjWW1ib3VUV2s2a3YwRUt4aEliUVZFVXh6bHRk?oc=5",
-   "line": "- [google_news] ‘시국선언문 복붙 발언’ 하루 만에 “사과”…탄핵 역풍에 몸낮춘 민주 - 한겨레 (규모: -)"
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHTS1fMmFqVzNmWWprZEl0R0VmRG9nOGMzQldES00tWEhaSTl4Y052bWlkd3ZLTldDdGZiZVdaRmJ0NHpmc2ZIVWJtdi1BYmR3R0ZsUHBNOHU2bVBRcG43RG94OGxPMk1MT0E?oc=5",
+   "line": "- [google_news] [사설] 탄핵 불신·반감 키우는 민주당의 거듭된 설화 - 한겨레 (규모: -)"
   },
   {
-   "keyword": "무서운 민심 이반…레임덕 문턱 왔다 - 경향신문",
+   "keyword": "‘조희대 대리인’ 이종석 “탄핵, 파면 아닌 다른 목적 있었나 중점 검토” - 한겨레",
    "source": "google_news",
    "traffic": 0,
    "context": [],
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xNERSMXlPY2VjTVJzWlBoTnAyd1VUVW11TDhRZ3FSdDRmd0VrNzJwM2NJbkE5Nmw3OWVfSFF6TUpQNzBtb2lBMng2VUdIcHFPZWNRdm9iN2Rpd9IBX0FVX3lxTE1ueUc1OEJhUkNBb0o3U3dmOG5tTjBlOXdqX0dadkd1Y1dXZ2djcWhlTjc0dVBMUTN3dWtrb29aRTQyVzNpV3hsOEZjUEhpZzE0MlhkOHJQdENsTGNKLS1J?oc=5",
-   "line": "- [google_news] 무서운 민심 이반…레임덕 문턱 왔다 - 경향신문 (규모: -)"
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTcDhKcnpyQ3pBR0p0U2EyZU5VbWxuWDhtcUNQQVlTU0NvaUNfSHA4WDE0aldvX2tJZV9TVFZWQlc2UzhyM2Ewa2YwbTlJTTllQlRrQkktTVBta0VRR1VrdFUtS3FTWThuZkE5ZXNWc0lVUQ?oc=5",
+   "line": "- [google_news] ‘조희대 대리인’ 이종석 “탄핵, 파면 아닌 다른 목적 있었나 중점 검토” - 한겨레 (규모: -)"
   },
   {
-   "keyword": "이 대통령, 시진핑과 16분 회동 “한반도 평화에 중국 역할 당부” - 한겨레",
+   "keyword": "‘복붙’ ‘경위 의심’ 잇단 실언 속 정청래 ‘탄핵소추는 내부결집용’ 발언에 또 당황 - 경향신문",
    "source": "google_news",
    "traffic": 0,
    "context": [],
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KVmhManpBTGJGblJmaksxZ3JwWFh0THZ3S3FNS0FOdFBoblhtYWZMTndjNnNKVmNnZVFtY3Q2djUyWmtySnl4R01GN0pzUTc3dmYyVTBYcG9sYlkwUEl5TWhWLUwzZTBfTm1v?oc=5",
-   "line": "- [google_news] 이 대통령, 시진핑과 16분 회동 “한반도 평화에 중국 역할 당부” - 한겨레 (규모: -)"
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUb3ZJMFF3NG9pWE9pTlhROEdSQlFER0x3d0VMeWRvUFRyc1FkRG9IcDFTQ3hfaUxWNEwxdkltZU5jRkhiX09iRzRjaGZOWlVTd21BYWtrbXJXZ9IBX0FVX3lxTE9UUGIyblQ2a3ZhRVRWNmRyc3o5US1yYThrNjNmbkhWUmI1MW5wTjB0SEtkS1doODFlX3ZDX2dSSkhvZlBOODJKTHNmNkI1U1Q4dUNWVy02MTZ1V2tvVVkw?oc=5",
+   "line": "- [google_news] ‘복붙’ ‘경위 의심’ 잇단 실언 속 정청래 ‘탄핵소추는 내부결집용’ 발언에 또 당황 - 경향신문 (규모: -)"
   },
   {
-   "keyword": "외신 “美러트닉, 삼성 지분 15% 내놔라…李대통령, 방미 취소까지 검토” - 매일경제",
+   "keyword": "‘피고발’ 한준호 취임사 “수사기관 공정성·정치적 중립 보장” - 한겨레",
    "source": "google_news",
    "traffic": 0,
    "context": [],
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YX09WY0VSbnRoSURfRHRDTm1fRjl1YmZqc21wWEhmTHkxR3pXSzNBaUNieFdkQkxxNWk1U215N0dyNE1DTGlpbkpBLXJsYzRNOTE0TFRn?oc=5",
-   "line": "- [google_news] 외신 “美러트닉, 삼성 지분 15% 내놔라…李대통령, 방미 취소까지 검토” - 매일경제 (규모: -)"
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MSVUzWXdFd2NXSjhIMFRoVG5KR0F2LS1SeWZxZHZvdElKWjA1VzdMNjc3ajJrZC1HMjlibHNmald1V1hnZjkwa3FOTWE0cEZDWFBELWxDOHkzRWJUM0lELXB2VQ?oc=5",
+   "line": "- [google_news] ‘피고발’ 한준호 취임사 “수사기관 공정성·정치적 중립 보장” - 한겨레 (규모: -)"
   },
   {
-   "keyword": "합참 “북한, 서해상으로 근거리 탄도미사일 포함 여러 발 발사” - 한겨레",
+   "keyword": "민주당 탄핵 소통위원장 “탄핵으로 당 분위기 일신? 상상도 안 해” - KBS 뉴스",
    "source": "google_news",
    "traffic": 0,
    "context": [],
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjQkZ5bW9HTElzQmlXTDNBXy1GOEJGT1RxMjc5UHZ3UE9ISlhrOGZIMUxfdmljVGg1Vk56SUl4eEFGRmFuc2JHYjRFeFJ6SjkwN1NmUTJzY0t3Yl9ZaU81QVYycWFwY2h2?oc=5",
-   "line": "- [google_news] 합참 “북한, 서해상으로 근거리 탄도미사일 포함 여러 발 발사” - 한겨레 (규모: -)"
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rQTZEWWJRNzI4ck1HQzV3a2RVUEJ1SDdvUmRSNXNLS3dFRlZEWFNhbS10Ri1TQ1pEZGxQXzhxYXlNRm84N01SVlp6TzNxNVJCcmVhV2ctbkxvNzA?oc=5",
+   "line": "- [google_news] 민주당 탄핵 소통위원장 “탄핵으로 당 분위기 일신? 상상도 안 해” - KBS 뉴스 (규모: -)"
   },
   {
-   "keyword": "정부, ‘2차 공공기관 지방이전 계획’ 23일 발표 - KBS 뉴스",
+   "keyword": "내일부터 ‘진짜 겨울’…아침 영하 5~8도, 주말엔 눈 소식 - 한겨레",
    "source": "google_news",
    "traffic": 0,
    "context": [],
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MVXktblRQOUxKSWJzZ2hrR2liTzhUZ2JjMzNEOTlWc0ZyNDBybERiYWdwelNEdjBCX2Y4c1VSZ0xFd3YxUHBaUUV2djNpcFk3bVE5dllYZzlpbnc?oc=5",
-   "line": "- [google_news] 정부, ‘2차 공공기관 지방이전 계획’ 23일 발표 - KBS 뉴스 (규모: -)"
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxdW9LcVFYVUtEbWRzLUZkN2Y0YXlXZ1pIcFJtZjZqZE14TWI1WEhmYjhDQzlXOG9IemVlSHh4SlZSMVpqb0ZDS05ELVYyQlBzeC1oT1BXLVdSdHlJbVVzdU5xVThSeFNsdE9wc0gzeUtQZw?oc=5",
+   "line": "- [google_news] 내일부터 ‘진짜 겨울’…아침 영하 5~8도, 주말엔 눈 소식 - 한겨레 (규모: -)"
   },
   {
-   "keyword": "인천지법 단독판사들 \"대법원장 탄핵소추 유감‥재판독립 위협 시도 용납될 수 없어\" - MBC 뉴스",
+   "keyword": "\"대법원장 탄핵 멈춰라\" 국회 앞 분신한 남성 사망 - 조선일보",
    "source": "google_news",
    "traffic": 0,
    "context": [],
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YcFRHaUhHLWVvTzJUZ1dETHhWdkUtSXUzMEY1QlRiYk1LRS1MWUdlcHRvRzhnUmsyLUpxX0ViUWRPVzF1Y3pqUXNnbm44NWYtUTZCcElxenV1R2xudzBfNnVXVTdvY1N3cmFfZnZHUFRrdzNQUlAzb9IBeEFVX3lxTE8zN3l3V2N1VEowZ2IteENZbkxqY2ZleGtkQ3Ywcl9SZGJVOGFxX3NzRms5YVRFUERzVDBPMXBvOEpvdGx0S1VfYlRhXzhIb3RUSnh2VmM4QmZJWFV2UWZkYmN5UXNRLUQ4RENseGdqZXZNakdUeE01bA?oc=5",
-   "line": "- [google_news] 인천지법 단독판사들 \"대법원장 탄핵소추 유감‥재판독립 위협 시도 용납될 수 없어\" - MBC 뉴스 (규모: -)"
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZjNZczdtdVU3Yk1NWWFBdWJmX0N6Mm1iMk8zSmNPLW9ndUlnLXRWQk9BUTlEY1h5RnljNC1lWWFuN19OMjBhdUFNZlBoRlZ2dXlXakNTbWlFT2NiTzA2dElQSUV6eVpwd0c3blc0OTJqcksyaEJlYzhVQUlfeHhrc2tDTXpJUWRMMlNhQzljMzk?oc=5",
+   "line": "- [google_news] \"대법원장 탄핵 멈춰라\" 국회 앞 분신한 남성 사망 - 조선일보 (규모: -)"
   },
   {
-   "keyword": "동료 검사들, 박상용 면직 비판... \"징계 무슨 사유를 짜맞춘 거냐\" - 조선일보",
+   "keyword": "“한류는 정부가 만든 것“…’파친코’ 작가 발언 논란 - 연합뉴스TV",
    "source": "google_news",
    "traffic": 0,
    "context": [],
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU2d0VGJGaW1YU1hKdHFpZDlQMmRNbm9na0pxRG9KRGZzbG4yVzY4YUJtY0tmNFNuVzAwOHJSeVI4dHFKWm1wd1BXcVpCNjJoSG41SzhqVm16WkczOU1fZ1gwN2ROLWtwdjJKbWt2MHVYNXZsTS00d1c1eVdhMmQxYTVSc0tuQlE?oc=5",
-   "line": "- [google_news] 동료 검사들, 박상용 면직 비판... \"징계 무슨 사유를 짜맞춘 거냐\" - 조선일보 (규모: -)"
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5wWEJvdEdYeUxETXZ5UURNNEVOQ3FtVEU5YkdlQ0c0QUJSOVBwSDh6elM4X2dzcGRudzBnX3hhNldxOUk1VWxKSlBtY2xYY0Rtcmo1SmJrb2gzN09jYTdhLXNTZ1F2VFU?oc=5",
+   "line": "- [google_news] “한류는 정부가 만든 것“…’파친코’ 작가 발언 논란 - 연합뉴스TV (규모: -)"
   },
   {
-   "keyword": "반도체 기술 유출 알린 한국인, 中서 징역 8년 - 조선일보",
+   "keyword": "[사설]이재명 대통령 국정 지지율 20%대, 총체적 위기 직시하길 - 경향신문",
    "source": "google_news",
    "traffic": 0,
    "context": [],
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMS1HekdqYjI5aEprRnluOTBHM0xjeENpcF84ZmtSZ2w0dVNYWVRVOTNxRklnWU0xeXFhMnZWeTNjVTFlcC0wQjBZSzdOYW5SazdUMEtWd296U3FOOHRWQTBfOWRzcVBBMWZobXpGNG14OFdvelpGQ2tsSDFBd3UtNkRpc285NDdySHVtaE1iWEJzZ3VsR0tSN082MWVuQQ?oc=5",
-   "line": "- [google_news] 반도체 기술 유출 알린 한국인, 中서 징역 8년 - 조선일보 (규모: -)"
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TNnhwZS1nMHoxMm90WE1LRDdrNHF5SExFVzBMV3hjVnNlbHpxVkdyZDFyaktRaEFrYXJWYi1jc1VSN2VXUmNxSzFoVENKOXZfLTRkRnItb21OUdIBX0FVX3lxTFA1anZKQ1kwX3NORDVzRHpwVFZvUDl3NGNWdkY3X2RDNDdpZkowUnBWV0NzN1QwSGphWW5wR0Jldy0xRWV4VTdhVjdKSkZ6bXM0NS1lMllIWjJRTGxlTTlr?oc=5",
+   "line": "- [google_news] [사설]이재명 대통령 국정 지지율 20%대, 총체적 위기 직시하길 - 경향신문 (규모: -)"
   },
   {
-   "keyword": "강신철 “한미동맹 새롭게 출발해야”…헤그세스 “동맹 현대화로 더 강력하게” - 한겨레",
+   "keyword": "박상용, 조작기소 특검법 헌법소원‥\"살아있는 권력 위한 수사\" - MBC 뉴스",
    "source": "google_news",
    "traffic": 0,
    "context": [],
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxMGk4dEd2T0ZVRjY1dUdQLTE4RHp6WEZWRDg1V1pPVGVWZjNTNWpzNnRsLUdYeExCU2g0elhudVFuUkttYVlxZk5ydUNhMkN1Vk9UWjB1ZHozUHA0VC1fWHVabGRkTEJBMUpqSEJHcw?oc=5",
-   "line": "- [google_news] 강신철 “한미동맹 새롭게 출발해야”…헤그세스 “동맹 현대화로 더 강력하게” - 한겨레 (규모: -)"
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE90ZUJSckhsMjN3dGFWRXk4SUtpQkhQeVRCSzg2MkdNSkd6MHBZUGdlbVVBZk0xdllDc3ByRTJ3bTRBOThfTktPeWJSSTRvdHJQTHZyYm1GdUxPOGV6TEl3RC1xd1hkY09MaHRJVmdObzJ5WHB3dnFfVdIBeEFVX3lxTFBQRHVoMk5qUE9ZUWNWdzZyTDZ2aHVJdjJZSWdSdGplT2JwdlJ6a2dsYXFxR1VHd0lKNjBMU2RpT081S0lyMENCdjU4N2JKZTBqRnFjcld3ODNDbmNGNXIzNDlnOXJsR1dkdi1MWVBmSk5keGQ5Ul8tTw?oc=5",
+   "line": "- [google_news] 박상용, 조작기소 특검법 헌법소원‥\"살아있는 권력 위한 수사\" - MBC 뉴스 (규모: -)"
   },
   {
-   "keyword": "트럼프, G20 정상회의 돌연 종료…이 대통령 발언 못 해 - 연합뉴스TV",
+   "keyword": "中 \"내년 1월 만료되는 미중 무역휴전 연장할 것\" - 연합뉴스TV",
    "source": "google_news",
    "traffic": 0,
    "context": [],
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xNEgxYzFBZGtZWk84NV83NTREVWNtdjhtV1dEeDh4SDgzOTdaeEZ4UlIzMWd5VzlVMFZvZmswT2gyYVBVeWlOS3NsM3lGUi1fYW9mQW1abE02cVpnMURUUThGejJhVVU?oc=5",
-   "line": "- [google_news] 트럼프, G20 정상회의 돌연 종료…이 대통령 발언 못 해 - 연합뉴스TV (규모: -)"
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14cmFQYTVZYm5fQkM2OEVCX3FSX2JFZ0tvNUVhOFBlYV9yVGxpM01ZbGJ0Y3p2ZFBqMG5ZU3JlSjdSWllMT3hQbDVLZnMySWFEWG9Dak9idEwzSzVGX1dVR1BIb2tCczg?oc=5",
+   "line": "- [google_news] 中 \"내년 1월 만료되는 미중 무역휴전 연장할 것\" - 연합뉴스TV (규모: -)"
   },
   {
-   "keyword": "쿠슈너·윗코프, 벨라루스 첫 방문…러·우크라 포로 교환 참관 - 연합뉴스",
+   "keyword": "세라 두테르테 필리핀 부통령 탄핵안 가결 - KBS 뉴스",
    "source": "google_news",
    "traffic": 0,
    "context": [],
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QMXB5ZE5CaFgxY2pQTHQ4UDN0d2pkNHg4MmUzTHg1Nnk4a2l1VGFEU3V5NlhhQTh4VklRSnBHdi0xWHpTWjAyRnhlTUNMMU9iTWY4b041a0hzU0nSAWBBVV95cUxOQnJZRjhqUW0yZ2hGRHBIZGFzR2pPVGJIX3gxSE9aZFhBeWZIbE5BUmZJSUR2cXdUVkd3cUlpRnNIZFJlYmFpYmQ5Y3lKbDlxVkp6VTlRbWl3TjlCWnBHM2s?oc=5",
-   "line": "- [google_news] 쿠슈너·윗코프, 벨라루스 첫 방문…러·우크라 포로 교환 참관 - 연합뉴스 (규모: -)"
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xNkpkY290czZoV255Z2ctc1FsMkxlYnZrVExyNzg0SXZiaDlTS3pSSXZaS1lMSTVQN2NuOFNJODdjV0JXNVk5aUZzS3luY0h3MTZTYmZ6VDNJOGM?oc=5",
+   "line": "- [google_news] 세라 두테르테 필리핀 부통령 탄핵안 가결 - KBS 뉴스 (규모: -)"
   },
   {
-   "keyword": "트럼프·시진핑, 반도체 협력 합의… “中에 더 많은 반도체 수출” - Chosunbiz",
+   "keyword": "北, 이달 들어 탄도미사일 세 차례 발사하고 '침묵' 이어가 - 연합뉴스",
    "source": "google_news",
    "traffic": 0,
    "context": [],
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWmNCc0VSX0l1enVJa2JiVFZMaW5sYUI1X0cxWW0ya05EdHFTZHJDX2tqZVB1TFp4U3h4cmdDR0s4MVRhVjE2SEt1eVVTXzFSeExrcWNVek9GQVRMX090NGN4QWZZNnhDQ214dHFQZ0xMbEtyVHZWX2RmalFZWU45ZlVlbzQ2Nld1enJiM05yeVdsT3ZlcGdYN1Q1Qzk1QdIBsgFBVV95cUxQajhial9sb2ktNkszaFRjZ2I2VDhjTm01YTkzNkZ5SklTSGJGVXVNc002MHZLWlBXTUhhT0pDOFdpYzMzOC1hejdBVWYtTUFzbFc0OVRyY001bWFmejFIQXotMC15RU1KT21OMTg2dy0wZ1J4MFd3VF9iMkc3Yl9rVWh3OU9jSEFLSUg4Q04wOHpiN2d0cGk5OTVFcFpDemtaWURsS0ctOTQ0RGVISDVSSW1R?oc=5",
-   "line": "- [google_news] 트럼프·시진핑, 반도체 협력 합의… “中에 더 많은 반도체 수출” - Chosunbiz (규모: -)"
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIZFpiSElTdnNQMEdMZzVkMFJ5azZfdzlBU2lJU2N3c0hiM0xEZG5SdXJhWDljMmFVOWROMXhOdlVuWVVrUkQwTDVFZVVuakJWQWgzUGJVRGhLRWvSAWBBVV95cUxNZXllMEFSaWZ3R1pUOXl2QnFDeEsxTUs0U2RiQ3Nrc3JrY29BUGtvZlJTWlpqU2NhTFM5Y00xVFdLc2EzTWVUNjYxdUJSNVZVOXB5RDZlYV9DZ1o3b2VIaFY?oc=5",
+   "line": "- [google_news] 北, 이달 들어 탄도미사일 세 차례 발사하고 '침묵' 이어가 - 연합뉴스 (규모: -)"
   },
   {
-   "keyword": "푸틴 G20 회의서 “침공 아니다” 재차 주장···국제법 따져보니 - 경향신문",
+   "keyword": "일본 자위대원 채찍·전기충격기 동원한 ‘사적 훈련’에 사망…5명 체포 - 경향신문",
    "source": "google_news",
    "traffic": 0,
    "context": [],
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZVmhydGliMi1weTlkMV84TmJUUjc0TThiX2c3dWdaR05hLVVhYzAwODdMY21VZXR6V1ZZdmU3N2I4TV9sQ1RoYjU5OHFTemE4bWU2emNkU0ZPQdIBX0FVX3lxTE53M2NKS1hvdFVZLXpSaDZKcU9mQWVnVG5DcndzaTBDMFlqNmg1ZjNCaFpGTUlPalF4clBmdkg4QUNsTmVCblpkRDJQOEpxcHhSSHZNRlVMM01ocklrOHVB?oc=5",
-   "line": "- [google_news] 푸틴 G20 회의서 “침공 아니다” 재차 주장···국제법 따져보니 - 경향신문 (규모: -)"
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10b25WYnN0c3ZzN01uaEwtOF9xaTdrSnZKV2NnV3BYeFZnWU5RVDg4WkNZTmk4QkhjMkRmTGQyZDJRbUN5M2d5Vm9GV2NDN3dBRXROaV84ZjV4QdIBX0FVX3lxTFBiaTMzUXRsZDZ2dTF2MHJaWkVIQzNEeV9kRUwyX3FSSG9kbFJ6ZVlWR1V2VnRTTEdEbmUtOTBycUVTYzBuN0RmYTgwSXBsRm1seHhjRkdJZXpPZnhCMHB3?oc=5",
+   "line": "- [google_news] 일본 자위대원 채찍·전기충격기 동원한 ‘사적 훈련’에 사망…5명 체포 - 경향신문 (규모: -)"
   },
   {
-   "keyword": "코스피, 간신히 반등해 5,000선 사수…코스닥 1% 하락(종합) - 연합뉴스",
+   "keyword": "한은 \"세종 이전에 최소 9천6백억 원 필요‥OECD 36개국 중앙은행 본점 수도에 위치\" - MBC 뉴스",
    "source": "google_news",
    "traffic": 0,
    "context": [],
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16NU5IZFIwUkljN28xcElRWkYyX3pBelBfdFRybW5ROHVYSlpJNHZiWDdzMUx2UGhwbUpNUDVDZ1JhYjdWXzBISjRPd2JQZVBGUFVqbXlqenItcFnSAWBBVV95cUxNa1Z5eHRqdmw5S1FaZzQ4Q0JIV042cFJPUmdhNGxtcnVVTEY1b2xBNHdOM0tqbGtSZHR0Q3pYV2pRMWxwWHlLMFpEZGpudkdwLXlHbGlEd1hnUmZRVGxpY3Y?oc=5",
-   "line": "- [google_news] 코스피, 간신히 반등해 5,000선 사수…코스닥 1% 하락(종합) - 연합뉴스 (규모: -)"
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rYjFiWEhISDVJeE50SWJ4Vm14UlhvU25TQW8tb1M1YXBHY1BieGZsWlJkS2JtS2RhZ2lVVnlvel9TZXJ2bmpfalJNVlRtSF9ucXMwWGNLS0E4eTVoVlFkVUNKeGx2a05QN1E3eldrZFZHczVMT3fSAXZBVV95cUxNVjVGR2ctckVabENWcHZwSE00N2RQdG41NlVOTGdFY3NwSV85bDdsU0pwVThCQzA3UDF0ZDdrdVN6M3lTazBfUG5CN1k1SEJROUpzVzV5bHpUS0o4NjQ0NlVTN2ZnNlFmTEhEMTd4akRsclB2aWt3?oc=5",
+   "line": "- [google_news] 한은 \"세종 이전에 최소 9천6백억 원 필요‥OECD 36개국 중앙은행 본점 수도에 위치\" - MBC 뉴스 (규모: -)"
   },
   {
-   "keyword": "아시아나 마지막 운항 날…환한 미소로 배웅한 사람들 [현장영상] - KBS 뉴스",
+   "keyword": "‘통합 대한항공’ 오늘 출범…국제선 여객 50% 차지, 소비자 부담 커지나 - 한겨레",
    "source": "google_news",
    "traffic": 0,
    "context": [],
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rREsydFhzU3RJRmp6MHZqZVk2N0lmZ2dabnBTMXNRYUJacjlwRm1jZ2F6dzhjUWFROXZza0ZBU1ljNGJoeEtOSEhmYzJDaDRBN25nV1o0MnJTQWM?oc=5",
-   "line": "- [google_news] 아시아나 마지막 운항 날…환한 미소로 배웅한 사람들 [현장영상] - KBS 뉴스 (규모: -)"
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xQmFuUnEwWXJIZEo1U1hYMVB0Ri0tR1NiY0RNZGI4NzllZVdqQkhDQnMzaUpWbXZmcEtNejdhNGhMUG9veDFyakwwV1o4OUJKT0lXRklMRjhxNlpzRFFXaGxPMjF3VlN0cEE?oc=5",
+   "line": "- [google_news] ‘통합 대한항공’ 오늘 출범…국제선 여객 50% 차지, 소비자 부담 커지나 - 한겨레 (규모: -)"
   },
   {
-   "keyword": "신현송 총재, 한은 ‘세종 이전설’에 “심장을 몸에서 분리하는 것” - 한겨레",
+   "keyword": "우리은행도 AI 해킹피해…개인정보 1만4천건 유출(종합) - 연합뉴스",
    "source": "google_news",
    "traffic": 0,
    "context": [],
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ES3NZbkxEQnlCTGJGcW9HX0xZVmxXSlA1ZnE3dG1kTWk4QVN5WHpZNDJYVFVvVWxiRFdrM0ViMjFZOXFISEh2WVlqYWVQbC1oR0tjc1FKMDZTMFd5d1QyQ01lRVg5MktTQ3U1c21ncXBudw?oc=5",
-   "line": "- [google_news] 신현송 총재, 한은 ‘세종 이전설’에 “심장을 몸에서 분리하는 것” - 한겨레 (규모: -)"
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DSmtRampUbG9yZUZZYVpfeVZCcnVUNkUyMnEwYjAtZG4zcWUzeFp5Wm16MWlWWGhsUUY1eTFKQ1pSSTMxalpCRHdWektXY0lZajdrckRXMThGdlnSAWBBVV95cUxPSXZFazQ2eEs0NXcxamcxVG04ejNrc1dCaUFfc2JmQ0ROMm1RVXVCQUJtNUgxY2tFNWpINXhtZm04VExWVEJkYUwxTEdZTy16c3lPdWpRYzVOTlB0VXBsSU8?oc=5",
+   "line": "- [google_news] 우리은행도 AI 해킹피해…개인정보 1만4천건 유출(종합) - 연합뉴스 (규모: -)"
   },
   {
-   "keyword": "뉴욕주 검찰도 엔비디아 조사…젠슨황 불륜·칩 밀반출 수사 - 연합뉴스TV",
+   "keyword": "건설업 꺾이면 내수 못 살리는데…정부는 지원 대신 규제 늘렸다 - 한국경제",
    "source": "google_news",
    "traffic": 0,
    "context": [],
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPUHE2Vmt5UXJXaGUyZUtJRkViSHFkQzVCMF9VWlhSWDNzUGM1bHdScjV5YmtuUnY5YURBdmx1WWUxMWlmU3VuWTc0aG5PUjBEM1EtV28xdEVUc0U1bFFWaExaU3RtLWs?oc=5",
-   "line": "- [google_news] 뉴욕주 검찰도 엔비디아 조사…젠슨황 불륜·칩 밀반출 수사 - 연합뉴스TV (규모: -)"
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XdkpKVEFrWW9FVEhnLXBnYTgwSDRwVlhKUmIwRDJFOWtRekNtaW1WbVlVRFVvdWVhVU4zT2hKSkRwdnVkVE5ISXFObmljZjd0aTZlOEdlZHZUZw?oc=5",
+   "line": "- [google_news] 건설업 꺾이면 내수 못 살리는데…정부는 지원 대신 규제 늘렸다 - 한국경제 (규모: -)"
+  },
+  {
+   "keyword": "국내 최대 광학망원경에 별빛 보정 기술 도입…\"3·10배 선명\" - DongA Science",
+   "source": "google_news",
+   "traffic": 0,
+   "context": [],
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rendfczd3QUJMZXhqSUVETXdHemIzUW5oMWNtWTg0elgzbXl0MGNJYk9BeXFZTjBQX3pPZ0ZrZ0lYNzZ4Zjl4WkhNVlU5VW9id3ZTYQ?oc=5",
+   "line": "- [google_news] 국내 최대 광학망원경에 별빛 보정 기술 도입…\"3·10배 선명\" - DongA Science (규모: -)"
   },
   {
    "keyword": "겨울 밤하늘 수놓은 쌍둥이자리 유성우-Xinhua - 신화망",
@@ -274,92 +278,84 @@
    "line": "- [google_news] 겨울 밤하늘 수놓은 쌍둥이자리 유성우-Xinhua - 신화망 (규모: -)"
   },
   {
-   "keyword": "[강대성의 혁신수업] 유능한 비서, 현명한 주인 - 투데이신문",
+   "keyword": "[사이테크+] \"126억년 전 초기 우주서 원시은하 발견…최초 별 형성 단서\" - 매일경제 마켓",
    "source": "google_news",
    "traffic": 0,
    "context": [],
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40S3pSTFlDX3VIdWlsSzZRNlZDa3phQ05VYzFyY1ZCVEhwR0FPNVh4ZVE4OW43Y3pOWlY1d2M1LTdNbUxBekVpeWlDeG9rYU5BSGY0OTVORHhWZUg1eURmNE0xLTRMdUdiZmhV0gFvQVVfeXFMT1pIUXQ2U0RxZ2ZSY2xfRjI3bC1OTnlJTktLeDRXS3BvaTY4SG1zZWlXbFhDWTZzUS1HWXFXQTc5NThxMVR5aGRFZGs1UEVydF9hbzJmZzA4RUlVMlA0c2lFTjBoNUpjS2x0dW5RemZn?oc=5",
-   "line": "- [google_news] [강대성의 혁신수업] 유능한 비서, 현명한 주인 - 투데이신문 (규모: -)"
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tRGNZYWdpS0tyZzY0aWhUUGVmTGNueWF6ZWV5akFGLW00QVVNNVNZQlRtdHZsWG1ndzlqd2R1NXZ4UXY5MllyQThsQ2lfc0pURlE?oc=5",
+   "line": "- [google_news] [사이테크+] \"126억년 전 초기 우주서 원시은하 발견…최초 별 형성 단서\" - 매일경제 마켓 (규모: -)"
   },
   {
-   "keyword": "[써보니] 코딩 몰라도 게임 제작…'유니티스파크'로 아이디어 실현 - 연합뉴스",
+   "keyword": "태양 질량 100배 블랙홀 존재…'우주 신호' 100건 추가발견 - 연합뉴스",
    "source": "google_news",
    "traffic": 0,
    "context": [],
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96cEY0ZFJWcmh5Yk1jVDhoeDF4bW5Rb1NQV0hXU1p1dkJEbmhTclg1STlQX0hJWDlEZTlPMVZLYWRQcFNqNm5PNW50TlJac2lUWXg1dGNBdjhhZm_SAWBBVV95cUxNSHRWT21iNy1oU1dndG1KMEFtVlF5VlEyOVZodERkUFFIakZ0dnd4NGNneUN3Um50NnN1akdnUU5QQ1hOOEVENzVodmRTamIwOFNJTVFpajhvREo2UlVxNmM?oc=5",
-   "line": "- [google_news] [써보니] 코딩 몰라도 게임 제작…'유니티스파크'로 아이디어 실현 - 연합뉴스 (규모: -)"
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mRWtORUVOaXhxaDczWHBUemJRWURCSmlDaXZVZURiMkVLd2JQTGZWT2RJYVprNElYbzN6MjFoS0dqZmI3RXdQdGtpdldKNWZLelRmcWtYQzZhYkXSAWBBVV95cUxPbk84Y1pDLTVQQWZLRjA3LWI2MkNIako2dXlWSFNpd2xkdDVTZ2VHRGVBdFVLTF9UZGZMSVB6OUdnMnlxNU1BdTBVNHhpQjNnSHJFalY3MjBiUnQwWk9STmo?oc=5",
+   "line": "- [google_news] 태양 질량 100배 블랙홀 존재…'우주 신호' 100건 추가발견 - 연합뉴스 (규모: -)"
   },
   {
-   "keyword": "난이도 조절 실패 인정한 '와우: 포에버' 레이드 대규모 너프 예고... 새 사령탑 '이안' 시험대 올랐다 - 게임포커스",
+   "keyword": "이혜영·이상민, 이혼 21년 만의 ’40억 빚 공방’…일단락에도 불씨 남아 - 연합뉴스TV",
    "source": "google_news",
    "traffic": 0,
    "context": [],
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9odXU3TVVMS2hBaVdETzJIOV91Z0dMa0w5V2QwR3JEQTdRdDVGSnZoWW51TDNId0hGMEFBdnpxLVhlUTh3R2RXM0JTMHFEdkYxdEJVSmgxNXdFclQwcy05Tw?oc=5",
-   "line": "- [google_news] 난이도 조절 실패 인정한 '와우: 포에버' 레이드 대규모 너프 예고... 새 사령탑 '이안' 시험대 올랐다 - 게임포커스 (규모: -)"
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uckVIMk43R2JjRlNtbms4dUJrMGt1MmhmOWw3UWt1NzMxcFNoSDhuTExaY2FHVWdRSzNTOWIwTEtISk5IcXIya2V5Rnp3TUtSU1hBa3dMbnJzRXJTWS0tejVKR0VzMnM?oc=5",
+   "line": "- [google_news] 이혜영·이상민, 이혼 21년 만의 ’40억 빚 공방’…일단락에도 불씨 남아 - 연합뉴스TV (규모: -)"
   },
   {
-   "keyword": "이혜영, 40억 대신 변제?...이상민 \"70억 직접 갚았다\" 또 반박 - 머니투데이",
+   "keyword": "\"다른 남자 아기라니\" 남현희 모친 충격...전청조, 산부인과 찾아가 난동 - 머니투데이",
    "source": "google_news",
    "traffic": 0,
    "context": [],
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02SFVXYW9HaTgzMEtLMWZheFJqbm1nalpkWlRmZV9OSTNXZjNoZ2lfeW9yT3JKa3duV01WTTkxb2w4VHRwTjVHNktWQm5QVVkzQ2JiQ05pSTU1ZTBEbjlLMEw1VExxRnJVWl81aXRjTC1XQ1HSAXhBVV95cUxOUHRCT0twVGl1cTVYNDNxSVhUSHRzWXJrNjlVOXgxZ2VkUDJjMkpsdWxVbXN1TThpTGp4TW10ZkF3T0t3cDZDc2tlc0lCU21wOGhkUVE0WnlxelpqbDJkNDkxdXpWWkxZWHJwN2Q5OEV4RHNxSXAtY3g?oc=5",
-   "line": "- [google_news] 이혜영, 40억 대신 변제?...이상민 \"70억 직접 갚았다\" 또 반박 - 머니투데이 (규모: -)"
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mVEN0QXhpWlVFVm5QSlNUTHM5X2NSVFZQSUhMMW9CeWhVS0Mta3VRWG1EX1MtakRKZ205bzdteGc0RUgzb3JFMnFaUVRZcFpEQjcwZHFwUTk0czFXQndCSDF0V2ZhUnNKNF800gFwQVVfeXFMT0NVdTRXU3RhOFNFUWg5REFIQUxhWnJHS0V5R19nejZsd3hrU3owaHMxZHViVWFEZjVvZGZHQlI0S0diRGRWenh3MGsxbHFwVWk5VWlYM04xdWZoMG1BYTFlT3FhQVFhcElZX3kyQzdJMA?oc=5",
+   "line": "- [google_news] \"다른 남자 아기라니\" 남현희 모친 충격...전청조, 산부인과 찾아가 난동 - 머니투데이 (규모: -)"
   },
   {
-   "keyword": "‘어벤져스: 둠스데이’···죽어도 돌아오는 영웅들 - 주간경향",
+   "keyword": "35기 영식, \"기독교 다니는 사윗감 어떠신지?\" 의미심장 직진 ('나는 솔로') - 조선일보",
    "source": "google_news",
    "traffic": 0,
    "context": [],
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83eDFpRXhnbU9FaWNWaW9sVlFoeHN3R1BVeWlpYk1UOXVEZTdkZ0lrVXhnT1ZIa0RyUFY4S1ZIdURYWmQyZzNoc0VnZUo1QnpuNzMzaFNKRDZ4c3FjZmc?oc=5",
-   "line": "- [google_news] ‘어벤져스: 둠스데이’···죽어도 돌아오는 영웅들 - 주간경향 (규모: -)"
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYVRpT04xa1lCSXczWVhNVXdoQWlIVVo4bFNRVzFGRzFWWkdOQmFxc1VuS3d0VFFzT18wMmQ2aGdzVVBwdG5rSDl0WmUyT1V0dmllN2pPd2NJLV9RX0x0MnhUSGZMNmo3S0RocE5RMkZLd3djaHFySDd4VzhLN1dUR3BzNldqVEcyRW9kbXBlSQ?oc=5",
+   "line": "- [google_news] 35기 영식, \"기독교 다니는 사윗감 어떠신지?\" 의미심장 직진 ('나는 솔로') - 조선일보 (규모: -)"
   },
   {
-   "keyword": "MC몽, 내년 1월 여자친구와 비공개로 결혼 - 연합뉴스",
+   "keyword": "김우석·강나언, 공개 열애 2년여 만에 결별…\"앞날 응원하는 좋은 동료로\" - 뉴스1",
    "source": "google_news",
    "traffic": 0,
    "context": [],
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NR0dib0NNX1lPXzJydjNSMTBDN1NjTUhfdFR2Zm5HQjBHZFBycGtVRS1COURkVF9VdXdCN0ZMRlFBNk5kUmFpUGo4cXRIb1NnZnV0Qk5YYjdUajjSAWBBVV95cUxQejNITk40eGdlTEZOR2NyWE9NZV9nYklUckpoSV9VLVdfOGt2UEs4R2hHRUJRM3VLcF80RVg5MVQ5X2lzUjBScDBMVzBONzFXNDlVa1RJME9jOEVWcE9nZVg?oc=5",
-   "line": "- [google_news] MC몽, 내년 1월 여자친구와 비공개로 결혼 - 연합뉴스 (규모: -)"
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yVUthQm1zTFI1OFV2Ry1DcXotaWZKOXkwUVB0SWp2eGN1TGE4Xy1iWl9tbVN0dGNQczM4ZEVBSS1pYTIxdTJBdURsZVE2YnhWWHNzVDRvNjZGdlpHeklRZmxOMmo?oc=5",
+   "line": "- [google_news] 김우석·강나언, 공개 열애 2년여 만에 결별…\"앞날 응원하는 좋은 동료로\" - 뉴스1 (규모: -)"
   },
   {
-   "keyword": "‘눈성형 7차례’ 강예원 “1일1식” 군살 제로 일상 복귀 [DA★] - 스포츠동아",
+   "keyword": "여자배구 샐러리캡 3억 삭감에 김연경 작심 발언 \"선수들 연봉 도대체 어디까지 낮추려는 것인지...\" - 머니투데이",
    "source": "google_news",
    "traffic": 0,
    "context": [],
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SVm1sZUFqOEtkRFhSZ2x1cHVHOXlvYjRaRjMtUUZGUnFLalhOVDNsX0xoQzU5bUpOSjBmMXE4b29rUDJRTUViUFExb0dKVjJXcFlFUXJ3MmYzLVhTckc4UG5qUG8xTjNTMGV3UTdR?oc=5",
-   "line": "- [google_news] ‘눈성형 7차례’ 강예원 “1일1식” 군살 제로 일상 복귀 [DA★] - 스포츠동아 (규모: -)"
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1UXA1ZFlLdG9LTFZkdmRzeWZ2RGlGUXc3YWJodVZZZWpiVnEyTjc2X1BvMDdLanpvSGJzRU15R1pNY1drd3FrV3REbDU5VG9JVENLOVBOYUtQRXhxZG9kWGZHbVk4VjRXTnfSAW9BVV95cUxQS3FDTU10NS0yN0Z4REhtWTYzRUcwTFVGZGRhLUdpekZFbmxraFNNcEY3MFdKY1RKbjNySUI0WnlkWlYtd1NodmJZNmllWnJYdXUxcl9BV0JNeGlUaHFHd2tqTDRQWHZaWDA2VktRMUE?oc=5",
+   "line": "- [google_news] 여자배구 샐러리캡 3억 삭감에 김연경 작심 발언 \"선수들 연봉 도대체 어디까지 낮추려는 것인지...\" - 머니투데이 (규모: -)"
   },
   {
-   "keyword": "‘축구의 신’ 메시, MLS 첫 MVP 3연패…3회 수상도 최초 - 동아일보",
+   "keyword": "이강인, 아틀레티코 이적 후 첫 ‘멀티 도움’…국왕컵 16강행 견인 - 경기일보",
    "source": "google_news",
    "traffic": 0,
    "context": [],
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wbWxvd2F4ZUFtR0FwUEt0ZERwZVk3bUlZME5vdjdZQlFBazBkckxrbzl4NndhWU9ueDAxYXNwbmsySGpHems1empjVEE2R0ZKRUlEMG13cWJhcHJUSmI0QTR5U1Q3VmprUVEwaENqclhPNndB0gFmQVVfeXFMTmNOVG00YjhQcUZJZE9TMmhjNzlBYWE4aHRieURnbkNpOG05TjU0MTY2dXp2ZEZSOE9HMk52dlBDZ21Vd1ZiS0xVbnZvUnlXektQaW8wT0pCdlJicEJnUWNibzBGQzFB?oc=5",
-   "line": "- [google_news] ‘축구의 신’ 메시, MLS 첫 MVP 3연패…3회 수상도 최초 - 동아일보 (규모: -)"
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KTENvczY3aVpSZHQ4bEJXNGFWOWxINjl4MThscnh4M3Z0TzQyNjNGaG1PQVRQZi1LbHNOTHFBMEZXTzdmdWY4eWdIeGg5a0dFWklJRVAtYnk5Uk0?oc=5",
+   "line": "- [google_news] 이강인, 아틀레티코 이적 후 첫 ‘멀티 도움’…국왕컵 16강행 견인 - 경기일보 (규모: -)"
   },
   {
-   "keyword": "\"이현중 NBA 승격은 운명\"…윈터 쇼케이스 전 美 현지 언론 극찬 - 뉴스핌",
+   "keyword": "남녀 프로농구 '라이징 스타' 노구치·이주영, '별들의 축제' 출격 예고 - 한국일보",
    "source": "google_news",
    "traffic": 0,
    "context": [],
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DUDF1WHJzYWNYR1JaVUp0aG5TSmEweG90Tmc4UlNlc0M1Y0owSk9DT1FzSm1WalVXRTNjYjRvREppekE2NWxxX0JSZnpTTk9BVWVJRWF5UFltUQ?oc=5",
-   "line": "- [google_news] \"이현중 NBA 승격은 운명\"…윈터 쇼케이스 전 美 현지 언론 극찬 - 뉴스핌 (규모: -)"
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iUEhlWUMtQzVRZjBVLTlFejcxZ1NlLUEwQy1mRER3VFhFQjBSZ09OVGtNeFMxZFFjQnQ1R3Jzb2djRUxyaDBjMDFwUWQ2QW5GZ3J0NTJnRW5teVVIZzVNVmFWVlJPWnpwT0Z3Y25B0gFzQVVfeXFMUHNSNEhGUGxnaDlXNDVac1lodDcySzVQUklOc2ZHcmhzVUJocmswOWp4a2VYcWFYaWxlSVZZYWRaR05RQVZ2aFdzUkZWT0lmWWpndEhyLVlYVV9JR3RsN3dUTndPcWJONnRvMm1lakN1aDM2RQ?oc=5",
+   "line": "- [google_news] 남녀 프로농구 '라이징 스타' 노구치·이주영, '별들의 축제' 출격 예고 - 한국일보 (규모: -)"
   },
   {
-   "keyword": "KBO, 2026년 구단별 연봉 상위 40명 합계 금액 발표 - 엔디엔뉴스",
+   "keyword": "이현중, 꿈의 무대 NBA 밟을까…마줄스 감독은 “충분하다” 단언 - KBS 뉴스",
    "source": "google_news",
    "traffic": 0,
    "context": [],
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBweXJGb0R4TUh2emc1RVJEaTZWSmFCNXMwUExodGtzWVpLS0dRUHhSQkw5UlJ1Rm5QRWhoWVJGS2JzWW1sclc1M3AyUXhsN3ZUT2VBaTJZWDBoQ2hOZHo1OHF1cm1wX3dJVGxDcWpB0gFyQVVfeXFMUHRXQXd3VVhXS0M3dm5nZmRmNVBFTFFURTVwcF9SbURVSGZJUzZBR3JtdkRnQkN0ZW9tZ2V2a1NRSzNZLWNCWXRCRk8tYVNIekFHQTA5bEdoekJLMjZFUVpfOThTVzUwSjdmVXdPMklEU013?oc=5",
-   "line": "- [google_news] KBO, 2026년 구단별 연봉 상위 40명 합계 금액 발표 - 엔디엔뉴스 (규모: -)"
-  },
-  {
-   "keyword": "프로배구 도로공사, 현대건설 꺾고 리그 1위 탈환 - 매일일보",
-   "source": "google_news",
-   "traffic": 0,
-   "context": [],
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tYUZub1QtTk9vbkZ2WlgyN2VKRnRveUdpTm5KaUZsbTBmSGxTWE5FbGJEclhfak1VQ0VWME9PN2daR3B5YmhnSjZpOXl2bWVxeWtMN1AtbUIwa0xyamtfTFBEZWQ?oc=5",
-   "line": "- [google_news] 프로배구 도로공사, 현대건설 꺾고 리그 1위 탈환 - 매일일보 (규모: -)"
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSTEZsTVpJNE9EMHZEMko1Z0lTVDEyUm5aaGYtSU9vWmdSUW1xbWtxVGFWUTlmMG5aWkV0NmRYQmNBcHlmZE1fekk2RVFrakd2UHd5VlpNNVRHVVc5SFZWYzhzcjdPdw?oc=5",
+   "line": "- [google_news] 이현중, 꿈의 무대 NBA 밟을까…마줄스 감독은 “충분하다” 단언 - KBS 뉴스 (규모: -)"
   }
  ]
 }
