@@ -1,0 +1,202 @@
+{
+ "theme": "정부 지원·제도 변화",
+ "topic": {
+  "topic": "아동수당 대상 확대와 지역 추가지원",
+  "keyword": "아동수당 대상 확대",
+  "angle": "대상 연령, 금액, 소급·직권신청, 피싱 주의",
+  "why": "매년 대상이 넓어지는 제도라 놓치기 쉬움"
+ },
+ "title": "아동수당 월 10만 원, 지역 따라 최대 13만 원?",
+ "mood": "calm",
+ "caption": "아동수당 대상이 매년 한 살씩 넓어지고 지역 추가지원도 있어요. 소급·직권신청과 피싱 주의점까지 정리했어요.",
+ "hashtags": [
+  "아동수당",
+  "육아지원",
+  "복지로",
+  "정부지원",
+  "제도변경"
+ ],
+ "visual_style": "warm cinematic documentary photograph, soft teal and amber lighting",
+ "scenes": [
+  {
+   "narration": "여러분 이거 생각보다 사람들 잘 몰라요. 아동수당 받는 아이 나이가 해마다 한 살씩 넓어지고 있다는 거요.",
+   "headline": "아동수당 대상, 넓어져요",
+   "keywords": "child allowance, expanding",
+   "image_prompt": "Extreme close-up of a small child's hand reaching up toward a stack of glowing coins, dramatic scale contrast, soft warm light, motion blur of falling coins",
+   "motion": "pull_out",
+   "chart": null
+  },
+  {
+   "narration": "올해 3월 개정 법률이 공포됐어요. 대상은 매년 한 살씩 올려 13세 미만까지 넓히는 게 목표예요.",
+   "headline": "8세 미만에서 13세 미만으로",
+   "keywords": "age expansion, staircase",
+   "image_prompt": "Low angle view of a wide staircase with small children's shoes on each step rising toward bright sky, diagonal composition",
+   "motion": "tilt_up",
+   "chart": {
+    "type": "flow",
+    "badge": "확대 방향",
+    "nodes": [
+     {
+      "title": "지금",
+      "desc": "8세 미만"
+     },
+     {
+      "title": "매년",
+      "desc": "한 살씩 확대"
+     },
+     {
+      "title": "목표",
+      "desc": "13세 미만"
+     }
+    ],
+    "cta": "저장해 두세요"
+   }
+  },
+  {
+   "narration": "기본 금액은 월 10만 원이에요. 여기에 비수도권이나 인구감소지역이면 추가 지원이 붙어요.",
+   "headline": "기본 월 10만 원",
+   "keywords": "monthly allowance, money",
+   "image_prompt": "High angle view looking down at a single crisp banknote on a wooden table with scattered paper pieces, soft morning light",
+   "motion": "pan_left",
+   "chart": null
+  },
+  {
+   "narration": "그래서 월 최대 13만 원까지 받을 수 있어요. 지역별 금액은 시행령과 고시로 확인하세요.",
+   "headline": "지역 따라 최대 13만 원",
+   "keywords": "map regions, korea",
+   "image_prompt": "Large foreground paper map of countryside with a small distant city skyline in the background, diagonal composition, warm tones",
+   "motion": "pan_right",
+   "chart": {
+    "type": "compare",
+    "badge": "월 지급액",
+    "bars": [
+     {
+      "name": "기본",
+      "value": 10,
+      "display": "10만 원"
+     },
+     {
+      "name": "최대",
+      "value": 13,
+      "display": "13만 원"
+     }
+    ]
+   }
+  },
+  {
+   "narration": "올해 1월분부터 소급 적용돼요. 이미 지급이 끝난 아이는 직권신청으로 순차 지급돼요.",
+   "headline": "1월분부터 소급 적용",
+   "keywords": "calendar, back payment",
+   "image_prompt": "Wind-blown calendar pages flying past a window, light streaks, low angle, calm blue tones",
+   "motion": "tilt_down",
+   "chart": null
+  },
+  {
+   "narration": "보호자나 계좌가 그대로면 안내 문자에 1번만 회신하면 돼요. 바뀌었다면 주민센터에서 신청하세요.",
+   "headline": "바뀌었다면 주민센터로",
+   "keywords": "mobile phone, message",
+   "image_prompt": "Large smartphone in the foreground with a blurred small community center building far behind, shallow depth of field",
+   "motion": "push_in",
+   "chart": null
+  },
+  {
+   "narration": "문자에 링크나 앱 설치 요청이 있다면 피싱일 수 있어요. 눌러 보지 마세요.",
+   "headline": "링크 있으면 피싱 의심",
+   "keywords": "phishing warning, phone",
+   "image_prompt": "Dark phone screen glowing red with a warning shield shape, dramatic contrast between bright and dark, motion blur",
+   "motion": "pan_left",
+   "chart": null
+  },
+  {
+   "narration": "내 아이가 해당되는지 복지로에서 꼭 확인하고, 저장해 두고 필요할 때 꺼내 보세요.",
+   "headline": "복지로에서 확인하세요",
+   "keywords": "family, savings, calm",
+   "image_prompt": "Stable centered composition of a warm living room table with a notebook and a small piggy bank, soft window light",
+   "motion": "pull_out",
+   "chart": null
+  }
+ ],
+ "facts": "출처 보건복지부·복지로 '[이슈] 아동수당 대상·금액 확대 시행'(bokjiro.go.kr): 월 최대 13만 원(기본 월 10만 원, 비수도권·인구감소지역 아동 추가 지원 월 최대 2만 원, 인구감소지역에서 지역사랑상품권으로 받으면 월 1만 원 상당 추가). 대상은 현재 8세 미만에서 매년 1세씩 단계적으로 올라 13세 미만까지 확대(2030년까지 목표). 개정 법률 2026년 3월 20일 공포·시행, 2026년 4월 지급분부터 반영, 대상 확대와 지역 추가지원은 2026년 1월분부터 소급 적용. 이미 지급이 끝난 아동은 직권신청 절차로 순차 지급, 보호자·계좌 변경 없으면 안내 문자에 1 회신, 변경 시 주민등록 주소지 행정복지센터 신청. 안내 문자에는 링크나 앱 설치 요청이 없어 그런 문자는 피싱 가능성. 세부 금액은 시행령과 고시 확인.",
+ "sources": [
+  "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/news/news/1309511_1114.html",
+  "https://www.refininfo.com/child-benefit-2027-reform/"
+ ],
+ "blog": {
+  "titles": [
+   "아동수당 대상 확대, 월 10만 원에서 최대 13만 원까지",
+   "아동수당 지역 추가지원, 확인해야 할 4가지",
+   "아동수당 13세 미만 확대 계획, 달라지는 점",
+   "아동수당 소급 지급과 직권신청 방법"
+  ],
+  "main_keyword": "아동수당 대상 확대",
+  "sub_keywords": [
+   "아동수당 지역 추가지원",
+   "아동수당 소급",
+   "아동수당 직권신청",
+   "복지로"
+  ],
+  "meta_description": "아동수당 대상이 매년 한 살씩 넓어져 13세 미만까지 확대됩니다. 기본 월 10만 원, 지역 추가지원, 소급 지급과 직권신청, 피싱 주의점까지 정리했습니다.",
+  "intro": "아동수당 대상이 해마다 한 살씩 넓어지고 있다는 사실을 아직 모르는 분이 많습니다. 올해 3월 개정 법률이 공포되면서 대상 확대와 지역 추가지원이 정해졌어요. 이 글에서는 보건복지부와 복지로 안내를 바탕으로 핵심만 정리합니다.",
+  "sections": [
+   {
+    "heading": "대상은 어떻게 넓어지나요",
+    "body": "안내에 따르면 현재 8세 미만인 대상이 매년 1세씩 단계적으로 올라가 13세 미만까지 확대되는 것이 목표입니다. 2030년까지 13세로 넓히는 것이 목표라고 안내됩니다. 다만 해마다 어느 연령까지 받는지는 복지로 공지에서 한 번 더 확인하는 것이 안전합니다. 목표 연도와 단계는 이후 정책 변화에 따라 달라질 수 있습니다.",
+    "image": "scene_02.jpg",
+    "experience_hint": "우리 집 아이 나이가 대상에 들어가는지 직접 확인한 경험이 있다면 한 문장 덧붙여 보세요."
+   },
+   {
+    "heading": "금액은 얼마이고 지역 추가지원은 무엇인가요",
+    "body": "기본 금액은 월 10만 원입니다. 비수도권이나 인구감소지역에 사는 아동에게는 추가 지원이 있어 월 최대 13만 원까지 받을 수 있다고 안내됩니다. 인구감소지역에서 지역사랑상품권으로 받으면 월 1만 원 상당이 더해집니다. 지역별 구체적인 금액은 시행령과 고시에서 확인할 수 있습니다.",
+    "image": "scene_04.jpg",
+    "experience_hint": "거주 지역이 추가지원 대상인지 확인해 본 과정을 적어 보세요."
+   },
+   {
+    "heading": "소급 적용과 직권신청",
+    "body": "대상 확대와 지역 추가지원은 2026년 1월분부터 소급 적용됩니다. 반영은 준비기간을 거쳐 2026년 4월 지급분부터 이뤄진다고 안내됐어요. 이미 지급이 끝난 아동은 직권신청 절차를 거쳐 순차적으로 지급됩니다. 본인이 따로 신청하지 않아도 안내 문자가 올 수 있습니다.",
+    "image": "scene_05.jpg",
+    "experience_hint": "안내 문자를 받았다면 어떤 내용이었는지 간단히 적어 보세요."
+   },
+   {
+    "heading": "안내 문자를 받았다면",
+    "body": "보호자와 계좌 정보가 바뀌지 않았다면 안내 문자에 1번을 회신하는 방식으로 진행됩니다. 정보가 바뀌었다면 주민등록 주소지 행정복지센터에 신청해야 합니다. 안내 문자에는 링크나 앱 설치 요청이 들어 있지 않다고 합니다. 링크를 누르라거나 앱을 설치하라는 문자는 피싱일 수 있으니 눌러 보지 말고 복지로나 주민센터에 문의하세요.",
+    "image": "scene_07.jpg",
+    "experience_hint": "비슷한 피싱 문자를 받았을 때 대처한 경험이 있다면 알려 주세요."
+   }
+  ],
+  "faq": [
+   {
+    "question": "아동수당은 얼마를 받나요?",
+    "answer": "기본 월 10만 원이고, 비수도권·인구감소지역은 추가 지원으로 월 최대 13만 원까지 안내됩니다."
+   },
+   {
+    "question": "소급해서 받을 수 있나요?",
+    "answer": "대상 확대와 지역 추가지원은 2026년 1월분부터 소급 적용됩니다."
+   },
+   {
+    "question": "안내 문자의 링크를 눌러도 되나요?",
+    "answer": "안내 문자에는 링크나 앱 설치 요청이 없다고 하므로, 그런 요청이 있으면 피싱을 의심하세요."
+   }
+  ],
+  "conclusion": "정리하면 아동수당은 대상이 단계적으로 넓어지고 지역에 따라 금액이 달라집니다. 내 아이가 해당되는지는 복지로나 주민센터에서 확인하시고, 세부 기준은 공식 공고를 따르세요. 도움이 됐다면 저장해 두고 필요할 때 꺼내 보세요.",
+  "sources": [
+   "보건복지부·복지로 [이슈] 아동수당 대상·금액 확대 시행 https://www.bokjiro.go.kr/ssis-tbu/cms/pc/news/news/1309511_1114.html"
+  ],
+  "tags": [
+   "아동수당",
+   "아동수당대상확대",
+   "아동수당지역추가",
+   "아동수당소급",
+   "복지로",
+   "육아지원금",
+   "양육수당",
+   "보건복지부",
+   "정부지원",
+   "직권신청",
+   "피싱주의",
+   "인구감소지역",
+   "지역사랑상품권",
+   "육아정보",
+   "제도변경"
+  ]
+ }
+}
