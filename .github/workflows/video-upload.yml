@@ -73,7 +73,18 @@ jobs:
           git fetch --depth=1 origin "refs/heads/video/$VIDEO_ID:refs/remotes/origin/video/$VIDEO_ID"
           git worktree add --detach video "origin/video/$VIDEO_ID"
           echo "VIDEO_SHA=$(git rev-parse "origin/video/$VIDEO_ID")" >> "$GITHUB_ENV"
-          if git fetch --depth=1 origin "$RECORDS_BRANCH:$RECORDS_BRANCH"; then
+          # 브랜치가 '없음'(ls-remote 종료코드 2)과 '네트워크 오류'를 구분한다.
+          # 오류를 없음으로 착각해 빈 브랜치를 만들면 푸시 거절·README 충돌로 실행이 실패한다.
+          have=0; rc=1
+          for i in 1 2 3 4; do
+            rc=0; timeout 90 git ls-remote --exit-code --heads origin "$RECORDS_BRANCH" >/dev/null || rc=$?
+            if [ "$rc" = 0 ]; then
+              timeout 120 git fetch --depth=1 origin "$RECORDS_BRANCH:$RECORDS_BRANCH" && { have=1; break; }
+            elif [ "$rc" = 2 ]; then break; fi
+            sleep $((i * 10))
+          done
+          if [ "$have" = 0 ] && [ "$rc" != 2 ]; then echo "::error::$RECORDS_BRANCH 조회 실패(네트워크) — 새 브랜치를 만들지 않고 중단합니다"; exit 1; fi
+          if [ "$have" = 1 ]; then
             git worktree add records "$RECORDS_BRANCH"
           else
             git worktree add --orphan -b "$RECORDS_BRANCH" records
