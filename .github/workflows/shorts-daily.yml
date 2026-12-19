@@ -85,11 +85,11 @@ jobs:
           # 오류를 없음으로 착각해 빈 브랜치를 만들면 푸시 거절·README 충돌로 실행이 실패한다.
           have=0; rc=1
           for i in 1 2 3 4; do
-            rc=0; timeout 90 git ls-remote --exit-code --heads origin "$RECORDS_BRANCH" >/dev/null || rc=$?
+            rc=0; timeout 90 git ls-remote --exit-code --heads origin "refs/heads/$RECORDS_BRANCH" >/dev/null || rc=$?
             if [ "$rc" = 0 ]; then
               timeout 120 git fetch --depth=1 origin "$RECORDS_BRANCH:$RECORDS_BRANCH" && { have=1; break; }
             elif [ "$rc" = 2 ]; then break; fi
-            sleep $((i * 10))
+            [ "$i" -lt 4 ] && sleep $((i * 10))
           done
           if [ "$have" = 0 ] && [ "$rc" != 2 ]; then echo "::error::$RECORDS_BRANCH 조회 실패(네트워크) — 새 브랜치를 만들지 않고 중단합니다"; exit 1; fi
           if [ "$have" = 1 ]; then
@@ -196,11 +196,11 @@ jobs:
           # 오류를 없음으로 착각해 빈 브랜치를 만들면 푸시 거절·README 충돌로 실행이 실패한다.
           have=0; rc=1
           for i in 1 2 3 4; do
-            rc=0; timeout 90 git ls-remote --exit-code --heads origin "$RECORDS_BRANCH" >/dev/null || rc=$?
+            rc=0; timeout 90 git ls-remote --exit-code --heads origin "refs/heads/$RECORDS_BRANCH" >/dev/null || rc=$?
             if [ "$rc" = 0 ]; then
               timeout 120 git fetch --depth=1 origin "$RECORDS_BRANCH:$RECORDS_BRANCH" && { have=1; break; }
             elif [ "$rc" = 2 ]; then break; fi
-            sleep $((i * 10))
+            [ "$i" -lt 4 ] && sleep $((i * 10))
           done
           if [ "$have" = 0 ] && [ "$rc" != 2 ]; then echo "::error::$RECORDS_BRANCH 조회 실패(네트워크) — 새 브랜치를 만들지 않고 중단합니다"; exit 1; fi
           if [ "$have" = 1 ]; then
