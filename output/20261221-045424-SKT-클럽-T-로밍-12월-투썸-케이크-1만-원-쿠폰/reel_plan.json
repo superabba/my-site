@@ -1,0 +1,34 @@
+{
+  "style": "swiss-motion",
+  "label": "스위스 타이포",
+  "reason": "참여 조건을 차근차근 짚는 안내형 주제",
+  "duration": 46.35977083333332,
+  "fps": 30,
+  "rate": "+0%",
+  "frames": [
+    4.56,
+    10.72,
+    15.55,
+    21.23,
+    26.93,
+    32.58,
+    38.4,
+    44.01
+  ],
+  "music": {
+    "mood": "bright",
+    "track": "bright/revolution-void-scattered-knowledge.m4a",
+    "credit": "🎵 Scattered Knowledge - Revolution Void (CC BY 3.0, 편집) http://freemusicarchive.org/music/Revolution_Void/The_Politics_of_Desire/revolution_void_-_10_-_scattered_knowledge"
+  },
+  "narration": [
+    "해외에서 로밍만 써도 케이크 쿠폰이 나온다는 이벤트, 조건부터 확인해 보겠습니다.",
+    "SKT의 클럽 T 로밍은 T 멤버십과 로밍을 결합한 여행 혜택 프로그램입니다.",
+    "대상은 baro 요금제 가입 고객이라고 안내됩니다.",
+    "12월에는 첫 로밍 이용 고객에게 투썸플레이스 케이크 1만 원 할인 쿠폰을 줍니다.",
+    "다만 선착순 3만 명이라 마감될 수 있으니 여행 전에 미리 확인하세요.",
+    "첫 로밍 기준은 공식 안내에 세부 내용이 없어서 앱 공지를 봐야 합니다.",
+    "요금제, 첫 로밍 해당 여부, 앱 공지 세 가지만 점검하시면 됩니다.",
+    "출국 전에 볼 수 있도록 저장해 두시고, 여행 가는 분께 공유해 주세요."
+  ],
+  "cards": []
+}
