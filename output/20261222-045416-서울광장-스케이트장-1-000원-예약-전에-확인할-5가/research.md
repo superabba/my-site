@@ -1,0 +1,4 @@
+- 서울광장 공지 26-27 스케이트장 운영 안내 (https://plaza.seoul.go.kr/archives/18954)
+- 서울시 미디어허브 (https://mediahub.seoul.go.kr/archives/2020384)
+- 아주경제 2026-12-18 (https://www.ajunews.com/view/20261218181510660)
+- 쿠키뉴스 2026-12-18 (https://www.kukinews.com/article/view/kuk202612180161)
