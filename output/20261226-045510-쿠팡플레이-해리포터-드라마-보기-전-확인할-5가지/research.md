@@ -1,0 +1,5 @@
+- 이투데이 '드라마로 돌아온 해리 포터⋯25일 쿠팡플레이 독점 공개' (https://www.etoday.co.kr/news/view/2662802)
+- bnt뉴스 '드라마 해리 포터 25일 쿠팡플레이 OTT 공개' (https://www.bntnews.co.kr/article/view/bnt202612180215)
+- Deseret News, HBO 해리포터 시리즈 공개 일정 (https://www.deseret.com/entertainment/2026/12/01/harry-potter-hbo-series-release-schedule/)
+- MTN '쿠팡플레이 새 요금제 또' (https://news.mtn.co.kr/news-detail/2026070811415975623)
+- 연합뉴스(다음) '쿠팡 유료멤버십 4천990원→7천890원으로' 2024.4.12 (https://v.daum.net/v/20240412111328907)
