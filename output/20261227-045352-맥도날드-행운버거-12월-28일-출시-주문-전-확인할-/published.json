@@ -1,0 +1,39 @@
+{
+  "image_urls": [
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261227-045352-eb49ae9c/blog_01.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261227-045352-eb49ae9c/blog_02.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261227-045352-eb49ae9c/blog_03.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261227-045352-eb49ae9c/blog_04.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261227-045352-eb49ae9c/blog_05.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261227-045352-eb49ae9c/blog_06.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261227-045352-eb49ae9c/blog_07.jpg"
+  ],
+  "threads_image_urls": [
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261227-045352-eb49ae9c/frame_01.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261227-045352-eb49ae9c/frame_02.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261227-045352-eb49ae9c/frame_03.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261227-045352-eb49ae9c/frame_04.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261227-045352-eb49ae9c/frame_05.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261227-045352-eb49ae9c/frame_06.jpg",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261227-045352-eb49ae9c/frame_07.jpg"
+  ],
+  "video_urls": [
+    "https://cdn.jsdelivr.net/gh/superabba/my-site@c5224b0d49a3abcfc65bed9b8ba30b484c63fe3a/images/20261227-045352-eb49ae9c/reel.mp4",
+    "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261227-045352-eb49ae9c/reel.mp4"
+  ],
+  "reel_cover_url": "https://raw.githubusercontent.com/superabba/my-site/cardbot-data/images/20261227-045352-eb49ae9c/reel_cover.jpg",
+  "posts": {
+    "reels": {
+      "media_id": "18149624698609782",
+      "permalink": "https://www.instagram.com/reel/DhcP2iux9Rc/"
+    },
+    "threads": {
+      "media_id": "18114302432245018",
+      "permalink": "https://www.threads.com/@economypub/post/DhcP_NjkV3H"
+    },
+    "youtube": {
+      "media_id": "mwquyUQm-6U",
+      "permalink": "https://youtube.com/shorts/mwquyUQm-6U"
+    }
+  }
+}
