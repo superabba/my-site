@@ -1,0 +1,4 @@
+- 뉴스1 (https://www.news1.kr/industry/distribution/6397430, 2026-12-24)
+- 헤럴드경제 (https://biz.heraldcorp.com/article/10979393, 2026-12-24)
+- 컨슈머와이드 (https://www.consumerwide.com/news/articleView.html?idxno=67696, 2026-12)
+- 재단법인 한국로날드맥도날드하우스 (https://www.rmhc.or.kr)

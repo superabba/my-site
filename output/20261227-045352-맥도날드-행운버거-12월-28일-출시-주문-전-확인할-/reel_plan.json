@@ -1,0 +1,32 @@
+{
+  "style": "news-package",
+  "label": "방송 뉴스 패키지",
+  "reason": "출시를 앞둔 핵심 사실을 뉴스 브리핑처럼 정리하는 주제",
+  "duration": 33.7900625,
+  "fps": 30,
+  "rate": "+0%",
+  "frames": [
+    2.96,
+    8.43,
+    13.59,
+    18.4,
+    23.22,
+    28.03,
+    32.01
+  ],
+  "music": {
+    "mood": "bright",
+    "track": "bright/revolution-void-scattered-knowledge.m4a",
+    "credit": "🎵 Scattered Knowledge - Revolution Void (CC BY 3.0, 편집) http://freemusicarchive.org/music/Revolution_Void/The_Politics_of_Desire/revolution_void_-_10_-_scattered_knowledge"
+  },
+  "narration": [
+    "맥도날드 행운버거가 12월 28일에 출시됩니다.",
+    "버거는 골드와 골드 스페셜 두 가지이고, 스페셜에는 해시브라운이 들어갑니다.",
+    "컬리 후라이와 오렌지 맛을 더한 골드 맥피즈도 함께 나옵니다.",
+    "스페셜팩에는 포토카드 3종과 기부증이 함께 담깁니다.",
+    "버거 하나를 살 때마다 100원이 환아 가족을 위해 기부됩니다.",
+    "가격과 매장 재고는 주문 전에 앱이나 매장에서 확인하세요.",
+    "저장해 두시고 함께 드실 분께 공유해 주세요."
+  ],
+  "cards": []
+}
